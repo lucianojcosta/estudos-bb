@@ -6,16 +6,85 @@
     <title>Simulado</title>
     <link rel="stylesheet" href="../headermenufooter.css">
     <link rel="stylesheet" href="../estiloMaterias.css">
+    <style>
+        #configSimulado {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        #configSimulado h2 { margin-top: 0; color: #333; }
+        .linha-config {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .linha-config label { flex: 1; font-weight: 500; }
+        .linha-config input[type="number"] {
+            width: 80px; padding: 6px; border: 1px solid #ccc;
+            border-radius: 5px; text-align: center;
+        }
+        .total-questoes {
+            margin-top: 15px; font-weight: bold;
+            text-align: right; color: #444;
+        }
+        .botoes-acao {
+            display: flex; gap: 10px; margin-top: 20px;
+            justify-content: flex-end; flex-wrap: wrap;
+        }
+        .btn-principal {
+            background: #0066cc; color: white; border: none;
+            padding: 12px 24px; border-radius: 6px; cursor: pointer;
+            font-size: 1em; font-weight: bold; transition: background 0.2s;
+        }
+        .btn-principal:hover { background: #004c99; }
+        .btn-secundario {
+            background: #6c757d; color: white; border: none;
+            padding: 12px 24px; border-radius: 6px; cursor: pointer;
+            font-size: 1em; font-weight: bold; transition: background 0.2s;
+        }
+        .btn-secundario:hover { background: #545b62; }
+
+        /* BOTÃO ENCERRAR FLUTUANTE */
+        #btnFlutuanteEncerrar {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #c62828;
+            color: #fff;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 99999;
+        }
+        #btnFlutuanteEncerrar:hover { background: #a01c1c; }
+
+        /* RESUMO */
+        #resumoFinal {
+            max-width: 800px; margin: 30px auto; padding: 20px;
+            background: #fff; border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: none;
+        }
+        .tabela-resumo { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .tabela-resumo th, .tabela-resumo td { padding: 10px; text-align: left; border-bottom: 1px solid #eee; }
+        .tabela-resumo th { background: #f4f4f4; font-weight: 600; }
+        .tabela-resumo .acertos { color: #2e7d32; font-weight: bold; }
+        .tabela-resumo .erros { color: #c62828; font-weight: bold; }
+        .tabela-resumo .total-geral { background: #e8f4fd; font-weight: bold; }
+        .pontuacao-geral { text-align: center; font-size: 1.3em; margin: 15px 0; color: #0066cc; font-weight: bold; }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Simulado</h1>
-    </header>
-    <div class="menu-hamburguer" onclick="toggleMenu()">
-        <div></div>
-        <div></div>
-        <div></div>
-    </div>
+    <header><h1>Simulado</h1></header>
+    <div class="menu-hamburguer" onclick="toggleMenu()"><div></div><div></div><div></div></div>
     <nav class="menu" id="menu">
         <ul>
             <li><a href="../index.html">Início</a></li>
@@ -36,110 +105,295 @@
         </ul>
     </nav>
     <main>
-
-        <section class="campoQuestoes">
-            <div id="questoes"></div>
+        <!-- TELA 1: CONFIGURAÇÃO -->
+        <section id="telaConfiguracao">
+            <div id="configSimulado">
+                <h2>Escolha quantas questões de cada matéria</h2>
+                <div id="camposConfig"></div>
+                <p class="total-questoes">Total de questões: <span id="totalQuestoes">0</span></p>
+                <div class="botoes-acao">
+                    <button class="btn-secundario" onclick="restaurarPadroes()">Restaurar padrões</button>
+                    <button class="btn-principal" onclick="iniciarSimulado()">Iniciar Simulado</button>
+                </div>
+            </div>
         </section>
-        
+
+        <!-- TELA 2: QUESTÕES -->
+        <section id="telaQuestoes" style="display: none;">
+            <div style="text-align: center; margin-bottom: 20px;">
+                <button class="btn-principal" onclick="finalizarSimulado()" style="background: #c62828;">✋ Encerrar e Ver Resultado</button>
+            </div>
+            <div class="campoQuestoes">
+                <div id="questoes"></div>
+            </div>
+            <div style="text-align: center; margin-top: 30px; margin-bottom: 50px;">
+                <button class="btn-principal" onclick="finalizarSimulado()" style="background: #c62828;">✋ Encerrar e Ver Resultado</button>
+            </div>
+        </section>
+
+        <!-- TELA 3: RESUMO -->
+        <section id="resumoFinal">
+            <h2>Resumo do Simulado</h2>
+            <div id="conteudoResumo"></div>
+            <div class="botoes-acao" style="justify-content: center; margin-top: 30px;">
+                <button class="btn-principal" onclick="recomecar()">🔄 Recomeçar</button>
+            </div>
+        </section>
     </main>
-    <footer>
-        <p>&copy; 2025 - Lulubas</p>
-    </footer>
-   
-    <script src="../js/questoes.js"></script>
-    
-    
+
+    <footer><p>&copy; 2025 - Lulubas</p></footer>
 
     <script>
-  function embaralhar(array) {
-    for (let i = array.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-  }
+    const PADRAO = {
+        bancoDeDados: 10, conhecimentosBancarios: 0, desenvolvimentoDeSoftware: 10,
+        direitoAdministrativo: 10, engenhariaDeSoftware: 5, governancaDeTI: 5,
+        ingles: 5, matematica: 5, portugues: 5, probabilidadeEEstatistica: 5,
+        redesESeguranca: 5, sistemasOperacionais: 5
+    };
 
-  function carregarQuestoesSimulado(materia, quantidade) {
-    fetch('../dados/questoes.json')
-      .then(res => res.json())
-      .then(dados => {
-        const todas = dados[materia];
-        if (!todas) {
-          console.error(`Matéria "${materia}" não encontrada.`);
-          return;
+    const MATERIAS = {
+        bancoDeDados: "Banco de Dados", conhecimentosBancarios: "Conhecimentos Bancários",
+        desenvolvimentoDeSoftware: "Desenvolvimento de Software", direitoAdministrativo: "Direito Administrativo",
+        engenhariaDeSoftware: "Engenharia de Software", governancaDeTI: "Governança de TI",
+        ingles: "Inglês", matematica: "Matemática", portugues: "Português",
+        probabilidadeEEstatistica: "Probabilidade e Estatística", redesESeguranca: "Redes e Segurança",
+        sistemasOperacionais: "Sistemas Operacionais"
+    };
+
+    let questoesCache = null;
+    let questoesAtivas = [];
+
+    // CRIA O BOTÃO FLUTUANTE DIRETO NO BODY
+    const btnFlutuante = document.createElement("button");
+    btnFlutuante.id = "btnFlutuanteEncerrar";
+    btnFlutuante.innerHTML = "✋ Encerrar Simulado";
+    btnFlutuante.style.display = "none";
+    btnFlutuante.onclick = finalizarSimulado;
+    document.body.appendChild(btnFlutuante);
+
+    function renderizarCampos() {
+        const container = document.getElementById("camposConfig");
+        container.innerHTML = "";
+        Object.keys(MATERIAS).forEach(materia => {
+            const linha = document.createElement("div");
+            linha.classList.add("linha-config");
+            linha.innerHTML = `
+                <label for="qtd_${materia}">${MATERIAS[materia]}</label>
+                <input type="number" id="qtd_${materia}" data-materia="${materia}"
+                       min="0" max="100" value="${PADRAO[materia] || 0}">
+            `;
+            container.appendChild(linha);
+        });
+        container.querySelectorAll('input[type="number"]').forEach(inp => {
+            inp.addEventListener('input', atualizarTotal);
+        });
+        atualizarTotal();
+    }
+
+    function atualizarTotal() {
+        let total = 0;
+        document.querySelectorAll('#camposConfig input[type="number"]').forEach(inp => {
+            total += parseInt(inp.value) || 0;
+        });
+        document.getElementById("totalQuestoes").textContent = total;
+    }
+
+    function lerConfiguracao() {
+        const config = {};
+        document.querySelectorAll('#camposConfig input[type="number"]').forEach(inp => {
+            config[inp.dataset.materia] = Math.max(0, parseInt(inp.value) || 0);
+        });
+        return config;
+    }
+
+    function restaurarPadroes() {
+        Object.keys(MATERIAS).forEach(materia => {
+            const inp = document.getElementById(`qtd_${materia}`);
+            if (inp) inp.value = PADRAO[materia] || 0;
+        });
+        atualizarTotal();
+    }
+
+    function carregarJSON() {
+        if (questoesCache) return Promise.resolve(questoesCache);
+        return fetch('../dados/questoes.json').then(res => {
+            if (!res.ok) throw new Error("Erro HTTP " + res.status);
+            return res.json();
+        }).then(dados => {
+            questoesCache = dados;
+            return dados;
+        });
+    }
+
+    function embaralhar(array) {
+        const arr = [...array];
+        for (let i = arr.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+    }
+
+    function iniciarSimulado() {
+        const config = lerConfiguracao();
+        const total = Object.values(config).reduce((a, b) => a + b, 0);
+
+        if (total === 0) {
+            alert("Escolha pelo menos 1 questão em alguma matéria.");
+            return;
         }
 
-        const sorteadas = embaralhar(todas).slice(0, quantidade);
-        const container = document.getElementById("questoes");
+        carregarJSON().then(dados => {
+            const container = document.getElementById("questoes");
+            container.innerHTML = "";
+            questoesAtivas = [];
 
-        // Título da matéria
-        const titulo = document.createElement("h3");
-        const nomeFormatado = materia
-        .replace(/([A-Z])/g, ' $1')
-        .replace(/^./, str => str.toUpperCase());
-        titulo.textContent = `Questões de ${nomeFormatado}`;
-        container.appendChild(titulo);
+            // TROCA AS TELAS
+            document.getElementById("telaConfiguracao").style.display = "none";
+            document.getElementById("telaQuestoes").style.display = "block";
+            btnFlutuante.style.display = "block"; // MOSTRA O BOTÃO FLUTUANTE NO BODY
 
-        sorteadas.forEach((q, i) => {
-          const div = document.createElement("div");
-          div.classList.add("questao");
+            let algumaMateriaVazia = false;
 
-          const alternativasHTML = q.alternativas.map(alt => `
-            <button class="alternativa" data-correta="${q.correta}" data-escolha="${alt}" data-explicacao="${q.explicacao}">
-              ${alt}
-            </button>
-          `).join('');
+            Object.entries(config).forEach(([materia, qtd]) => {
+                if (qtd === 0) return;
+                const todas = dados[materia];
+                if (!todas || todas.length === 0) {
+                    algumaMateriaVazia = true;
+                    return;
+                }
 
-          div.innerHTML = `
-            <p><strong>Questão:</strong> ${q.pergunta}</p>
-            <div class="alternativas">${alternativasHTML}</div>
-            <p class="feedback"></p>
-          `;
+                const sorteadas = embaralhar(todas).slice(0, qtd);
+                const titulo = document.createElement("h3");
+                titulo.textContent = `${MATERIAS[materia]} (${sorteadas.length})`;
+                titulo.style.marginTop = "30px";
+                container.appendChild(titulo);
 
-          container.appendChild(div);
-        });
+                sorteadas.forEach((q) => {
+                    const div = document.createElement("div");
+                    div.classList.add("questao");
+                    const alternativasHTML = q.alternativas.map(alt => `
+                        <button class="alternativa" data-correta="${q.correta}" data-escolha="${alt}" data-explicacao="${q.explicacao}">
+                            ${alt}
+                        </button>
+                    `).join('');
 
-        document.querySelectorAll('.alternativa').forEach(btn => {
-          btn.addEventListener('click', function () {
-            const correta = this.dataset.correta;
-            const escolha = this.dataset.escolha;
-            const explicacao = this.dataset.explicacao;
-            const feedback = this.parentElement.nextElementSibling;
+                    div.innerHTML = `
+                        <p><strong>Questão:</strong> ${q.pergunta}</p>
+                        <div class="alternativas">${alternativasHTML}</div>
+                        <p class="feedback"></p>
+                    `;
+                    container.appendChild(div);
 
-            if (escolha === correta) {
-              feedback.innerHTML = `<span style="color:green;">✅ Resposta correta!</span><br>Explicação: ${explicacao}`;
-            } else {
-              feedback.innerHTML = `<span style="color:red;">❌ Resposta errada.</span><br>Resposta certa: <strong>${correta}</strong><br>Explicação: ${explicacao}`;
+                    const registro = { materia, respondida: false, acertou: false };
+                    questoesAtivas.push(registro);
+
+                    div.querySelectorAll('.alternativa').forEach(btn => {
+                        btn.addEventListener('click', function () {
+                            if (registro.respondida) return;
+                            const correta = this.dataset.correta;
+                            const escolha = this.dataset.escolha;
+                            const explicacao = this.dataset.explicacao;
+                            const feedback = this.parentElement.nextElementSibling;
+
+                            const acertou = escolha === correta;
+                            registro.respondida = true;
+                            registro.acertou = acertou;
+
+                            if (acertou) {
+                                feedback.innerHTML = `<span style="color:green;">✅ Resposta correta!</span><br>Explicação: ${explicacao}`;
+                            } else {
+                                feedback.innerHTML = `<span style="color:red;">❌ Resposta errada.</span><br>Resposta certa: <strong>${correta}</strong><br>Explicação: ${explicacao}`;
+                            }
+                            this.parentElement.querySelectorAll('button').forEach(b => b.disabled = true);
+                        });
+                    });
+                });
+            });
+
+            if (algumaMateriaVazia) {
+                alert("Atenção: algumas matérias não possuíam questões no arquivo JSON e foram ignoradas.");
             }
-
-            this.parentElement.querySelectorAll('button').forEach(b => b.disabled = true);
-          });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         });
-      });
-  }
+    }
 
-  const materiasConfig = {
-    bancoDeDados: 10,
-    conhecimentosBancarios: 5,
-    desenvolvimentoDeSoftware: 10,
-    direitoAdministrativo: 5,
-    engenhariaDeSoftware: 5,
-    governancaDeTI: 5,
-    ingles: 5,
-    matematica: 5,
-    portugues: 5,
-    probabilidadeEEstatistica: 5,
-    redesESeguranca: 5,
-    sistemasOperacionais: 5
-  };
+    function finalizarSimulado() {
+        if (questoesAtivas.length === 0) return;
 
-  Object.entries(materiasConfig).forEach(([materia, qtd]) => {
-    carregarQuestoesSimulado(materia, qtd);
-  });
+        const naoRespondidas = questoesAtivas.filter(q => !q.respondida).length;
+        const msg = naoRespondidas > 0
+            ? `Você deixou ${naoRespondidas} questão(ões) sem responder. Deseja encerrar e ver o resultado?`
+            : "Deseja encerrar o simulado e ver o resultado?";
 
-  function toggleMenu() {
-  document.getElementById("menu").classList.toggle("ativo");
-}
-</script>
+        if (!confirm(msg)) return;
+
+        btnFlutuante.style.display = "none"; // ESCONDE O BOTÃO
+        document.getElementById("telaQuestoes").style.display = "none"; // ESCONDE AS QUESTÕES
+
+        const resumo = {};
+        questoesAtivas.forEach(q => {
+            if (!resumo[q.materia]) resumo[q.materia] = { total: 0, acertos: 0, erros: 0, naoRespondidas: 0 };
+            resumo[q.materia].total++;
+            if (!q.respondida) resumo[q.materia].naoRespondidas++;
+            else if (q.acertou) resumo[q.materia].acertos++;
+            else resumo[q.materia].erros++;
+        });
+
+        let html = `<table class="tabela-resumo"><thead><tr>
+            <th>Matéria</th><th>Total</th><th>Acertos</th><th>Erros</th><th>Em branco</th>
+            </tr></thead><tbody>`;
+
+        let totalGeral = 0, acertosGeral = 0, errosGeral = 0, brancoGeral = 0;
+
+        Object.entries(resumo).forEach(([materia, r]) => {
+            totalGeral += r.total;
+            acertosGeral += r.acertos;
+            errosGeral += r.erros;
+            brancoGeral += r.naoRespondidas;
+            html += `<tr>
+                <td>${MATERIAS[materia] || materia}</td>
+                <td>${r.total}</td>
+                <td class="acertos">${r.acertos}</td>
+                <td class="erros">${r.erros}</td>
+                <td>${r.naoRespondidas}</td>
+            </tr>`;
+        });
+
+        html += `<tr class="total-geral">
+            <td>TOTAL</td><td>${totalGeral}</td>
+            <td class="acertos">${acertosGeral}</td>
+            <td class="erros">${errosGeral}</td>
+            <td>${brancoGeral}</td>
+        </tr></tbody></table>`;
+
+        const percentual = totalGeral > 0 ? ((acertosGeral / totalGeral) * 100).toFixed(1) : 0;
+        html += `<p class="pontuacao-geral">Aproveitamento: ${acertosGeral}/${totalGeral} (${percentual}%)</p>`;
+
+        document.getElementById("conteudoResumo").innerHTML = html;
+        document.getElementById("resumoFinal").style.display = "block";
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function recomecar() {
+        questoesAtivas = [];
+        document.getElementById("questoes").innerHTML = "";
+        document.getElementById("conteudoResumo").innerHTML = "";
+        
+        document.getElementById("resumoFinal").style.display = "none";
+        document.getElementById("telaQuestoes").style.display = "none";
+        document.getElementById("telaConfiguracao").style.display = "block";
+        
+        btnFlutuante.style.display = "none";
+        restaurarPadroes();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMenu() {
+        document.getElementById("menu").classList.toggle("ativo");
+    }
+
+    renderizarCampos();
+    </script>
 </body>
 </html>
