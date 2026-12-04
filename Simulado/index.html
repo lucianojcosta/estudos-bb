@@ -15,7 +15,15 @@
             border-radius: 10px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.1);
         }
-        #configSimulado h2 { margin-top: 0; color: #333; }
+        #configSimulado h2 { 
+            border: 2px solid #004080;
+            border-radius: 4px;
+            margin-top: 0; 
+            color: #333; 
+            font-size: 1.2em;
+            text-align: center;
+            padding: 7px;
+        }
         .linha-config {
             display: flex;
             justify-content: space-between;
@@ -69,7 +77,7 @@
 
         /* RESUMO */
         #resumoFinal {
-            max-width: 800px; margin: 30px auto; padding: 20px;
+            max-width: 100%; margin: 30px auto; padding: 20px;
             background: #fff; border-radius: 10px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: none;
         }
@@ -120,9 +128,6 @@
 
         <!-- TELA 2: QUESTÕES -->
         <section id="telaQuestoes" style="display: none;">
-            <div style="text-align: center; margin-bottom: 20px;">
-                <button class="btn-principal" onclick="finalizarSimulado()" style="background: #c62828;">✋ Encerrar e Ver Resultado</button>
-            </div>
             <div class="campoQuestoes">
                 <div id="questoes"></div>
             </div>
