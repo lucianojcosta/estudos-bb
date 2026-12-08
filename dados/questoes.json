@@ -9620,17 +9620,6 @@
         "explicacao": "Temos uma lista com 8 elementos, e uma estrutura for. Esse for irá iterar de (1, len(L)), ou seja, de 1 até o comprimento de L – 8. Então, seria a mesma coisa que escrevermos: <br>for k in range(1, 8) (lembrando que iremos, de fato, só até o 7) <br>Dentro do loop, temos um bloco de código que faz uma estrutura de troca de posições. Ele irá trocar a posição do valor referente ao k atual e o seu antecessor. Vamos fazer as iterações e ver o que acontece. <br>ITERAÇÃO 1: k = 1; L[1], L[0] = L[0], L[1] <br>Iremos inverter os valores. Sabemos que L[0] = 0 e L[1] = 1. Assim, basta invertermos a posição – então, a lista [0,1,1,2,3,5,8,13] passa  a ser [1,0,1,2,3,5,8,13]. Iremos ainda printar um valor, mas só nos interessa o último valor, então não nos preocupemos com isso agora. <br>ITERAÇÃO 2: k= 2; L[2], L[1] = L[1], L[2] <br>Agora movemos a posição 2 para a posição 1, e a posição 1 para a posição 2. <br>[1,0,1,2,3,5,8,13] > [1,1,0,2,3,5,8,13] <br>ITERAÇÃO 3: k=3; L[3], L[2] = L[2], L[3] <br>Vamos ser mais diretos agora, você já entendeu o funcionamento. <br>[1,1,0,2,3,5,8,13] > [1,1,2,0,3,5,8,13] <br>ITERAÇÃO 4: k=4; L[4], L[3] = L[3], L[4] <br>[1,1,2,0,3,5,8,13] > [1,1,2,3,0,5,8,13] <br>ITERAÇÃO 5: k=5; L[5], L[4] = L[4], L[5] <br>[1,1,2,3,0,5,8,13] > [1,1,2,3,5,0,8,13] <br>ITERAÇÃO 6: k=6; L[6], L[5] = L[5], L[6] <br>[1,1,2,3,5,0,8,13] > [1,1,2,3,5,8,0,13] <br>ITERAÇÃO 7: k=7; L[7], L[6] = L[6], L[7] <br>[1,1,2,3,5,8,0,13] > [1,1,2,3,5,8,13,0] <br>Terminamos as iterações – e agora podemos executar o print (L[-1]). Esse print nada mais faz do que printar o último elemento da lista (o de posição -1) – que é o 0. Se você entendesse nas primeiras iterações que o que estamos fazendo é empurrar o primeiro elemento para o fim da lista, ficaria muito rápido de resolver essa questão. (Gabarito: Letra A)"
       },
       {
-        "pergunta": "(FGV/TJ AP/2024) Analise o código Python a seguir.<br><img src='../dados/imgs/questao_desenvolvimento_127.png' alt='imagem da questão'><br>O valor exibido na execução desse código é:",
-        "alternativas": [
-        "a) -1", 
-        "b) 1", 
-        "c) 2", 
-        "d) 89", 
-        "e) 144"],
-        "correta": "d) 89",
-        "explicacao": "Vamos lá, temos uma lista de 2 elementos e um loop while. Enquanto o comprimento da lista for menor que 10, isso é, enquanto tivermos menos que 10 elementos na lista, iremos inserir um valor nessa lista – resultante da soma de L[-1] e L[-2]. Vamos destrinchar as iterações para verificar o que ocorre: <br>ITERAÇÃO 1: len(L) = 2; L = [1, 2] <br>L[-1] + L[-2] = 2 + 1 = 3 <br>Saída: L = [1, 2, 3] <br>ITERAÇÃO 2: len(L) = 3; L = [1, 2, 3] <br>L[-1] + L[-2] = 3 + 2 = 5 <br>Saída: L = [1, 2, 3, 5] <br>ITERAÇÃO 3: len(L) = 4; L = [1, 2, 3, 5] L[-1] + L[-2] = 5 + 3 = 8 <br>Saída: L = [1, 2, 3, 5, 8] <br>ITERAÇÃO 4: len(L) = 5; L = [1, 2, 3, 5, 8] <br>L[-1] + L[-2] = 8 + 5 = 13 <br>Saída: L = [1, 2, 3, 5, 8, 13] <br>ITERAÇÃO 5: len(L) = 6; L = [1, 2, 3, 5, 8, 13] <br>L[-1] + L[-2] = 13 + 8 = 21 <br>Saída: L = [1, 2, 3, 5, 8, 13, 21] <br>ITERAÇÃO 6: len(L) = 7; L = [1, 2, 3, 5, 8, 13, 21] <br>L[-1] + L[-2] = 21 + 13 = 34 <br>Saída: L = [1, 2, 3, 5, 8, 13, 21, 34] <br>ITERAÇÃO 7: len(L) = 8; L = [1, 2, 3, 5, 8, 13, 21, 34] <br>L[-1] + L[-2] = 34  + 21 = 55 <br>Saída: L = [1, 2, 3, 5, 8, 13, 21, 34, 55] <br>ITERAÇÃO 8: len(L) = 9; L = [1, 2, 3, 5, 8, 13, 21, 34, 55] <br>L[-1] + L[-2] = 55 + 34 = 89 <br>Saída:  L = [1, 2, 3, 5, 8, 13, 21, 34, 55, 89] <br>Na iteração 8, temos uma saída de L com 10 elementos, então interrompemos o loop, já que a condição len(L) < 10 deixou de ser satisfeita. A saída será o print(L[-1]), ou seja, o último elemento dessa lista – que é o 89. Portanto, correta a letra D. (Gabarito: Letra D)"
-      },
-      {
         "pergunta": "(FGV/TJ MS/2024) Observe o seguinte trecho de um código Python: <br><br>a = (1, 2, 3, 4, 5) <br>print(type(a)) <br><br>O resultado da execução do código apresentado é:",
         "alternativas": [
         "a) <class 'numpy.ndarray'>", 
@@ -11578,17 +11567,6 @@
         "Errado"],
         "correta": "Errado",
         "explicacao": "É absurdo pensar que se desconsidera atividades de elicitação de requisitos – não há o que se discutir nesse ponto. Além disso, o Manifesto Ágil afirma que, mesmo havendo valor na documentação extensa de software, valoriza-se mais o software em funcionamento. Em outras palavras, é errado afirmar que se desconsidera a produção de documentação, tendo em vista que há uma codificação não formal."
-      },
-      {
-        "pergunta": "(CESPE / TRE-PI – 2008) No que se refere a métodos ágeis de desenvolvimento de sistemas, assinale a opção correta.",
-        "alternativas": [
-        "a) A aplicação de método ágil para desenvolvimento de grandes sistemas pode enfrentar dificuldades que o tornem inviável.", 
-        "b) O documento de requisitos, apesar de abordar um conjunto pequeno de funcionalidades, deve especificar toda a necessidade do usuário.", 
-        "c) O sistema é construído em pequenos blocos, que irão compor uma versão a ser entregue aos usuários.", 
-        "d) A documentação de projeto deve ser feita pelo próprio desenvolvedor, seguindo padrões simplificados.",
-        "e) Para atingir os objetivos de agilidade exigidos, os desenvolvedores devem seguir processos simplificados para a construção do software."],
-        "correta": "a) A aplicação de método ágil para desenvolvimento de grandes sistemas pode enfrentar dificuldades que o tornem inviável.",
-        "explicacao": "a) Correto. Aqui temos a teoria e a prática: no início, tanto a teoria quanto a prática não recomendavam que as metodologias ágeis fossem aplicadas a sistemas grandes. No entanto, atualmente, isso já não é mais uma limitação. Hoje em dia, as metodologias ágeis adquiriram maturidade suficiente para desenvolver sistemas grandes e complexos. Porém, isso ainda está na teoria, por isso as questões ainda cobram. <br>b) Errado. Em metodologias ágeis, há uma documentação abrangente no início e detalhada somente o necessário durante o projeto conforme os objetivos das iterações e releases. No entanto, não existe um \"Documento de Requisitos\" - isso é coisa de metodologias tradicionais. Além disso, nenhum documento nunca conseguirá especificar todas as necessidades dos usuários. <br>c) Correto. Não vislumbro qualquer erro nesse item. Ora, metodologias ágeis são iterativas e incrementais, dividindo o sistema em pequenas partes e sempre entregando versões que agreguem valor aos usuários. Se você errou esse item, fique tranquilo - o vacilo foi da banca! <br>d) Errado. Documentação de Projeto? Isso é coisa de metodologias tradicionais. E, pensa comigo, o Product Backlog (do Scrum) é feito pelo desenvolvedor? Não, as histórias de usuário são escritas pelo Product Owner. <br>e) Errado. Não existe esse negócio de \"objetivos de agilidade exigidos\". Isso soa como se existissem métricas de agilidade que tivessem que ser atingidas."
       },
       {
         "pergunta": "(CESPE / TCE-PR – 2016) Os métodos ágeis para o desenvolvimento de software representam uma evolução da engenharia de software tradicional, uma vez que são aplicáveis a todos os tipos de projetos, produtos, pessoas e situações.",
@@ -16694,7 +16672,7 @@
           "D) Escolhemos a droga, <b><u>com tudo</u></b> trata-se de uma opção destrutiva.",
           "E) Conversávamos <b><u>a cerca</u></b> de nossas dificuldades com os sentimentos."
         ],
-        "correta": "C) Procuramos um psicólogo a fim de evitarmos maior sofrimento.",
+        "correta": "C) Procuramos um psicólogo <b><u>a fim</u></b> de evitarmos maior sofrimento.",
         "explicacao": "a) A forma correta é '<u>TAMPOUCO</u>', <u>advérbio</u> que traz consigo a ideia '<u>também não</u>', ou seja, não devemos usar 'tão pouco', pois não há uma ideia de quantidade. Incorreta. <br>b) A forma correta é '<u>SENÃO</u>' cujo sentido é de '<u>A NÃO SER</u>' (Ex. Nada nos resta <u>A NÃO SER</u> a angústia). Incorreta. <br>c) A forma '<u>A FIM DE</u>' forma está correta, pois temos a ideia de <u>finalidade/propósito</u>. Lembre-se que o '<u>afim</u>' é usado apenas para projetar a ideia de '<u>semelhante/correlato</u>' (Ex. Matemática e estatística são matérias AFINS). Alternativa correta. <br>d) A forma correta é '<u>CONTUDO</u>', ou seja, uma <u>conjunção adversativa</u> que traz consigo a <u>ideia de oposição/contraste</u> e não '<u>COM TUDO</u>'. Incorreta. <br>e) A forma correta é '<u>ACERCA</u>', ou seja, um termo que traz consigo a <u>ideia de assunto</u> (Ex. Falamos <u>SOBRE/ACERCA</u> do novo curso) <br>Gabarito letra C."
       },
       {
@@ -16742,7 +16720,7 @@
           "D) A fabricação de veículos movidos a combustão explica <u>por quê</u> aumentou significativamente a poluição nas grandes cidades.",
           "E) Seria impossível falar de energia sem associar o meio ambiente ao tema, <u>porquê</u> toda a energia produzida é resultado da utilização das forças oferecidas pela natureza."
         ],
-        "correta": "C) Os cidadãos deveriam saber os riscos de um apagão para conhecerem melhor o porquê da necessidade de economizar energia.",
+        "correta": "C) Os cidadãos deveriam saber os riscos de um apagão para conhecerem melhor o <u>porquê</u> da necessidade de economizar energia.",
         "explicacao": "a) Incorreto. Forma correta: “o porquê”, substantivo. <br>b) Incorreto. Forma correta: “porque”, conjunção. <br>c) Correto. Aqui temos substantivo, por isso veio acentuado e está precedido de artigo. <br>d) Incorreto. Forma correta: “por que”, no sentido de “por qual motivo”. <br>e) Incorreto. Forma correta: “porque”, conjunção. <br>Gabarito letra C."
       },
       {
@@ -16778,7 +16756,7 @@
           "D) O Texto I esclarece o motivo <u>porque</u> a Agricultura Familiar contribui para o uso sustentável dos recursos naturais.",
           "E) O Texto I expõe o <u>porque</u> de a Agricultura Familiar ser importante para o país."
         ],
-        "correta": "B) A Agricultura Familiar é importante por quê?",
+        "correta": "B) A Agricultura Familiar é importante <u>por quê</u>?",
         "explicacao": "Em A e C, temos “porque” conjunção, junto e sem acento. <br>Em D, a grafia correta seria “por que” (o motivo pelo qual). <br>Em E, temos substantivo “o porquê”, que deve ser acentuado e normalmente vem precedido de artigo. <br>Em B, temos uma interrogativa direta. Como está antes de pontuação final do período, será acentuado: “por quê”. <br>Gabarito letra B."
       },
       {
@@ -16838,7 +16816,7 @@
           "D) <b><u>Mau</u></b> ela se foi, já sinto sua falta.",
           "E) Perdi quem me protegeu <b><u>a</u></b> um ano."
         ],
-        "correta": "C) Apresentou-me a muitos autores, por isso tornei-me um leitor voraz.",
+        "correta": "C) Apresentou-me a muitos autores, <b><u>por isso</u></b> tornei-me um leitor voraz.",
         "explicacao": "Correta. Demais: por que, onde, mal, há."
       },
       {
@@ -17011,7 +16989,7 @@
           "d) Fui à livraria e comprei somente <u>um</u> livro, embora eu quisesse comprar mais.",
           "e) Hoje faz <u>um</u> lindo dia!"
         ],
-        "correta": "d) Fui à livraria e comprei somente um livro, embora eu quisesse comprar mais.",
+        "correta": "d) Fui à livraria e comprei somente <u>um</u> livro, embora eu quisesse comprar mais.",
         "explicacao": "Questão trata da diferença entre numeral e artigo indefinido. Quando há nítida indicação de quantidade, o termo é numeral; já, se há sentido de indeterminação, é um artigo indefinido. Assim, a única alternativa que traz o sentido de quantidade, ou seja, que é um numeral é a Letra (D)."
       },
       {
@@ -17052,7 +17030,7 @@
           "d) A segunda <u>via</u> do documento é sua.",
           "e) O jogo será transmitido <u>via</u> satélite."
         ],
-        "correta": "a) Esta estrada é a melhor via para chegar a São Paulo.",
+        "correta": "a) Esta estrada é a melhor <u>via</u> para chegar a São Paulo.",
         "explicacao": "No trecho original, o termo 'via' é um substantivo feminino e traz consigo a ideia de local/caminho. A alternativa A mantém a mesma classe e sentido. As demais: B e E são preposições (meio), C é verbo, D é substantivo com sentido diferente (cópia)."
       },
       {
@@ -17208,7 +17186,7 @@
           "d) As novas tecnologias de comunicação têm contribuído para a vida das pessoas de forma decisiva, <u>mais</u> precisamente nas relações interpessoais de caráter virtual.",
           "e) As recentes discussões a respeito das desigualdades sociais revelam que ainda falta muito para serem eliminadas, <u>mais</u> é preciso enfrentar questões fundamentais."
         ],
-        "correta": "d) As novas tecnologias de comunicação têm contribuído para a vida das pessoas de forma decisiva, mais precisamente nas relações interpessoais de caráter virtual.",
+        "correta": "d) As novas tecnologias de comunicação têm contribuído para a vida das pessoas de forma decisiva, <u>mais</u> precisamente nas relações interpessoais de caráter virtual.",
         "explicacao": "A questão pede para identificar a diferença entre o advérbio de intensidade 'mais' e a conjunção coordenativa adversativa 'mas'. Na letra D, temos o 'mais' (advérbio) reforçando a ideia de 'contribuir nas relações interpessoais'. Nas demais, a forma correta seria 'mas'."
       },
       {
@@ -17256,7 +17234,7 @@
           "d) <u>Por estar com</u> a barriga encolhida, vou levar [o paletó].",
           "e) Vou levar [o paletó], <u>visto que</u> a barriga está encolhida."
         ],
-        "correta": "a) Mesmo que a barriga fique encolhida, vou levar [o paletó].",
+        "correta": "a) <u>Mesmo que</u> a barriga fique encolhida, vou levar [o paletó].",
         "explicacao": "'Apesar de' é uma locução prepositiva concessiva, portanto é um conectivo equivalente a 'mesmo que, embora, conquanto, ainda que'. A única alternativa com conectivo concessivo é a primeira."
       },
       {
@@ -17340,7 +17318,7 @@
           "d) '<u>...para que</u> elas venham até você.' — (a fim de que)",
           "e) '<u>mas</u> quem estava procurando por você!' — (porém)"
         ],
-        "correta": "c) '...porque gostamos,' — (ao passo que)",
+        "correta": "c) '<u>...porque</u> gostamos,' — (ao passo que)",
         "explicacao": "'Porque' expressa causa/explicação; 'ao passo que' expressa tempo. As demais alternativas mantêm a relação de sentido: A) comparação, B) tempo, D) finalidade, E) oposição."
       },{
         "pergunta": "(CESGRANRIO - Esc BB/BB/Agente Comercial/2023) O trecho do parágrafo <u>'Pesquisando a fundo a grafia sonora, Braille percebeu suas limitações e pôs-se a aperfeiçoá-la'</u> pode ser reescrito, sem alterar o sentido que apresenta no texto, como:",
@@ -17387,7 +17365,7 @@
           "d) Todos os anos, <u>consome-se</u> muitas balas e chicletes em todo o país.",
           "e) Em muitas culturas, <u>defendem-se</u> calorosamente a existência da eternidade."
         ],
-        "correta": "c) Enganam-se a respeito da eternidade aqueles que creem nela.",
+        "correta": "c) <u>Enganam-se</u> a respeito da eternidade aqueles que creem nela.",
         "explicacao": "A regra básica de concordância é o verbo concordar com o núcleo do sujeito:<br>A) relaciona-se [a ideia de eternidade] (singular).<br>B) Referiram-se [as duas meninas] (plural).<br>D) consomem-se [muitas balas e chicletes] (plural).<br>E) defende-se [a existência da eternidade] (singular)."
       },
       {
@@ -17399,7 +17377,7 @@
           "d) Depois, as mães e avós doentes <u>tiveram vindo</u> até aqui.",
           "e) Talvez seja melhor ir depois de <u>vierem</u> as mães e avós doentes."
         ],
-        "correta": "c) Depois que eu vim, as mães e avós doentes ficaram curadas.",
+        "correta": "c) Depois que eu <u>vim</u>, as mães e avós doentes ficaram curadas.",
         "explicacao": "'Vim' está conjugado no mesmo tempo e modo de 'vieram' (pretérito perfeito do indicativo).<br>a) 'Vinherem' não existe.<br>b) 'Virem' é do verbo VER.<br>d) Forma incorreta.<br>e) 'Vierem' é futuro do subjuntivo."
       },
       {
@@ -17459,7 +17437,7 @@
           "d) O ideal <u>seria</u> que os clientes dos bancos comunitários <u>pudessem</u> aumentar sua renda mensal.",
           "e) Se os bancos <u>darem</u> mais crédito aos moradores, aumentará a construção de casas na comunidade."
         ],
-        "correta": "d) O ideal seria que os clientes dos bancos comunitários pudessem aumentar sua renda mensal.",
+        "correta": "d) O ideal <u>seria</u> que os clientes dos bancos comunitários <u>pudessem</u> aumentar sua renda mensal.",
         "explicacao": "O futuro do pretérito (seria) se correlaciona com o pretérito imperfeito do subjuntivo (pudessem). É a mais clássica correlação: 'Se eu pudesse, faria'."
       },
       {
@@ -17471,7 +17449,7 @@
           "d) É fundamental que <u>sejemos</u> um povo mais politizado.",
           "e) A população deseja que o sistema de saúde <u>sejais</u> melhor."
         ],
-        "correta": "b) Se fôssemos menos explorados, o país prosperaria mais.",
+        "correta": "b) Se <u>fôssemos</u> menos explorados, o país prosperaria mais.",
         "explicacao": "Observa-se mais uma vez a correlação pretérito imperfeito do subjuntivo com o futuro do pretérito: 'Se fôssemos... prosperaria'."
       },
       {
@@ -17495,7 +17473,7 @@
           "d) <u>Pode existir</u> obstáculos que os robôs sejam capazes de superar, como a locomoção e o diálogo.",
           "e) <u>Pode surgir</u> novas tecnologias para aperfeiçoar a conquista espacial."
         ],
-        "correta": "b) Devem existir formas de garantir a exploração de outras tarefas destinadas aos robôs.",
+        "correta": "b) <u>Devem existir</u> formas de garantir a exploração de outras tarefas destinadas aos robôs.",
         "explicacao": "O verbo 'haver' com sentido de existir é impessoal, fica na 3ª pessoa do singular. Numa locução verbal, o verbo 'haver' como principal 'contamina' o auxiliar: 'Deve haver', 'Pode haver'.<br>Os verbos 'existir' e 'surgir' são pessoais, o auxiliar concorda com o sujeito: 'Devem existir formas', 'Podem surgir novas tecnologias'."
       },
       {
@@ -17507,7 +17485,7 @@
           "d) Com o avanço das pesquisas em robótica nas últimas décadas, <u>delegam-se</u> atividades eminentemente humanas às máquinas.",
           "e) Para evitar que o crescimento da robótica provoque distorções incontroláveis, <u>necessitam-se</u> de leis protecionistas."
         ],
-        "correta": "d) Com o avanço das pesquisas em robótica nas últimas décadas, delegam-se atividades eminentemente humanas às máquinas.",
+        "correta": "d) Com o avanço das pesquisas em robótica nas últimas décadas, <u>delegam-se</u> atividades eminentemente humanas às máquinas.",
         "explicacao": "Na voz passiva sintética, temos 'prenunciam-se', no plural, porque o sujeito paciente é plural: 'Perguntas mais difíceis são prenunciadas'. O mesmo ocorre em 'delegam-se atividades eminentemente humanas', pois o sujeito é 'atividades eminentemente humanas'."
       },
       {
@@ -17519,7 +17497,7 @@
           "d) Na última manhã, a velha senhora chegou e o sol já <u>tinha surgido</u>.",
           "e) As grades <u>impressionariam</u> qualquer um que chegasse à cidade."
         ],
-        "correta": "d) Na última manhã, a velha senhora chegou e o sol já tinha surgido.",
+        "correta": "d) Na última manhã, a velha senhora chegou e o sol já <u>tinha surgido</u>.",
         "explicacao": "'Acostumara' é uma forma simples do pretérito mais-que-perfeito; 'tinha surgido' ou 'havia surgido' é a forma composta, equivalente a 'surgira', indicando um fato anterior a outro no passado."
       },
       {
@@ -17531,7 +17509,7 @@
           "d) Maria José sempre <u>soube</u> defender filhos e netos. (verbo SABER)",
           "e) Quando entrava numa briga, ela sempre <u>intervia</u> em meu favor. (verbo INTERVIR)"
         ],
-        "correta": "d) Maria José sempre soube defender filhos e netos. (verbo SABER)",
+        "correta": "d) Maria José sempre <u>soube</u> defender filhos e netos. (verbo SABER)",
         "explicacao": "Formas corretas:<br>a) previram (verbo VER)<br>b) opusesse (verbo POR)<br>c) acudia (verbo ACUDIR)<br>e) intervinha (verbo VIR)"
       },
       {
@@ -17543,7 +17521,7 @@
           "d) Todos <u>ansiam</u> que os eventos climáticos extremos não cheguem a causar problemas ambientais.",
           "e) Um grupo de pesquisadores <u>entreveu</u> a possibilidade de prejuízos na produção de energia por causa das alterações das chuvas na Amazônia."
         ],
-        "correta": "c) As variações do clima não afetariam o meio ambiente se a população interviesse nas políticas públicas.",
+        "correta": "c) As variações do clima não afetariam o meio ambiente se a população <u>interviesse</u> nas políticas públicas.",
         "explicacao": "a) 'virem' é a forma correta do futuro do subjuntivo de 'ver'.<br>b) 'mantivessem' é a forma correta (derivado de 'ter').<br>d) 'anseiam' é a forma correta (conjugação como 'odeiam').<br>e) 'entreviu' é a forma correta (derivado de 'ver')."
       },
       {
@@ -17567,7 +17545,7 @@
           "d) Embora eu <u>precisava</u> ser visto, sou ignorado.",
           "e) Se você <u>dormir</u> cedo, <u>ficaria</u> satisfeito."
         ],
-        "correta": "a) Como chovesse muito pela manhã, resolvi sair à tarde.",
+        "correta": "a) Como <u>chovesse</u> muito pela manhã, resolvi sair à tarde.",
         "explicacao": "O 'chovesse' deve ser lido como 'chovia'. Então, temos uma correlação básica de pretérito imperfeito com perfeito.<br>b) 'seríamos' é a forma correta.<br>c) 'ligará' é a forma correta.<br>d) 'precise' é a forma correta.<br>e) 'ficará' é a forma correta."
       },
       {
@@ -17579,7 +17557,7 @@
           "d) 'você <u>é</u> um contador.' (parágrafo 7)",
           "e) 'Seu QI o <u>ajuda</u> nas provas'. (parágrafo 7)"
         ],
-        "correta": "a) 'Entra em cena então um novo quociente'. (parágrafo 3)",
+        "correta": "a) '<u>Entra</u> em cena então um novo quociente'. (parágrafo 3)",
         "explicacao": "'Ocorrer' é verbo intransitivo, não pede complemento. O outro verbo intransitivo é 'entrar'. Cuidado! O termo 'em cena' não é objeto, é um adjunto adverbial, pois traz circunstância de lugar. A pegadinha era justamente essa.<br>'Envolver', 'mudar' e 'ajudar' foram usados como verbos transitivos diretos; 'é' é verbo de ligação."
       },
       {
@@ -17591,7 +17569,7 @@
           "d) Wando e Rô Rô também frequentavam o bar. [<u>frequentavam-nos</u>]",
           "e) O MiniBar produzia 6.000 litros por mês. [<u>produzia-se</u>]"
         ],
-        "correta": "b) Diolino gostava de mostrar a receita. [mostrá-la]",
+        "correta": "b) Diolino gostava de mostrar a receita. [<u>mostrá-la</u>]",
         "explicacao": "A - O pronome oblíquo sugerido substitui um objeto indireto, mas temos, na frase, um objeto direto.<br>B - O pronome oblíquo sugerido substitui um objeto direto, e temos, na frase, um objeto direto.<br>C - O pronome oblíquo sugerido substitui um objeto indireto, mas temos, na frase, um adjunto adverbial ('no carro').<br>D - Nesse caso, o tipo do pronome está correto, mas o problema é a sua flexão de número. O objeto direto, 'o bar', está no singular, mas o pronome oblíquo, 'nos', está no plural.<br>E - A expressão destacada é um objeto direto. O pronome 'se' não substitui um objeto direto."
       },
       {
@@ -17615,20 +17593,8 @@
           "d) Em centros com grandes aglomerações populacionais, <u>realiza-se</u> negócios nacionais e internacionais, além de um atendimento bastante diversificado, como jornais, teatros, cinemas, entre outros.",
           "e) Em todos os estudos geopolíticos, <u>considera-se</u> as cidades globais como verdadeiros polos de influência internacional, devido à presença de sedes de grandes empresas transnacionais e importantes centros de pesquisas."
         ],
-        "correta": "c) Há quase duzentos anos, atribuem-se às cidades a responsabilidade de motor propulsor do desenvolvimento e a condição de lugar privilegiado para os negócios e a cultura.",
+        "correta": "c) Há quase duzentos anos, <u>atribuem-se</u> às cidades a responsabilidade de motor propulsor do desenvolvimento e a condição de lugar privilegiado para os negócios e a cultura.",
         "explicacao": "A - O verbo deveria estar no singular para concordar com o sujeito 'papel'.<br>B - O verbo deveria estar no plural para concordar com o sujeito 'cidades'.<br>C - O verbo corretamente está no plural para concordar com o sujeito paciente composto 'responsabilidade e condição'.<br>D - O verbo deveria estar no plural para concordar com o sujeito 'negócios'.<br>E - O verbo deveria estar no plural para concordar com o sujeito 'cidades'."
-      },
-      {
-        "pergunta": "(CESGRANRIO / Petrobras / Médico do Trab. JR. / 2017) Ao contrário do período composto por coordenação, o período composto por subordinação apresenta ao menos uma oração sintaticamente dependente de outra. O seguinte período configura-se como composto por subordinação:",
-        "alternativas": [
-          "a) 'Como o aquecimento global está atrapalhando a aviação'",
-          "b) 'No mês passado, dezenas de voos foram cancelados nos EUA por causa do calor.'",
-          "c) 'Por lá, as temperaturas altas não impactam só as contas de luz.'",
-          "d) 'A sustentação <u>que as asas do avião garantem</u> depende da densidade do ar.'",
-          "e) 'Os efeitos dessa restrição de peso podem pesar no bolso das companhias aéreas e mudar operações pelo mundo todo.'"
-        ],
-        "correta": "d) 'A sustentação que as asas do avião garantem depende da densidade do ar.'",
-        "explicacao": "É necessário identificar as orações presentes em cada alternativa. Na letra D, existem duas orações: 'A sustentação depende da densidade do ar' (principal) e 'que as asas do avião garantem' (subordinada adjetiva). As demais alternativas apresentam apenas uma oração ou orações coordenadas."
       },
       {
         "pergunta": "(CESGRANRIO / Petrobrás / Advogado Júnior / 2015) No trecho 'as transformações em direção à sociedade da informação, em estágio avançado nos países industrializados', a expressão em destaque tem a função de completar o sentido da palavra <u>direção</u>, sendo, portanto, essencial à construção da frase.<br>A mesma função pode ser observada na expressão destacada em:",
@@ -17639,7 +17605,7 @@
           "d) 'as ações desse organismo internacional estão concentradas em <u>duas áreas principais</u>:'",
           "e) '<u>métodos e estratégias para a construção</u> de uma sociedade de informação global e justa.'"
         ],
-        "correta": "e) 'métodos e estratégias para a construção de uma sociedade de informação global e justa.'",
+        "correta": "e) '<u>métodos e estratégias para a construção</u> de uma sociedade de informação global e justa.'",
         "explicacao": "O termo preposicionado está ligado ao substantivo abstrato 'construção' e atua como paciente (complemento nominal). a) 'do cidadão' ligado ao substantivo concreto 'universo' (adjunto adnominal). b) 'de desenvolvimento' pode ser substituído por adjetivo (adjunto adnominal). c) termo com sentido de agente (adjunto adnominal). d) oração adjetiva restritiva."
       },
       {
@@ -17655,25 +17621,13 @@
         "explicacao": "A expressão 'à mercê da' indica o modo como 'deixaram um grande contingente de trabalhadores'."
       },
       {
-        "pergunta": "(CESGRANRIO / IBGE / Supervisor de Pesquisas / 2014) Há omissão do agente da ação verbal pelo recurso à voz passiva em:",
-        "alternativas": [
-          "a) 'o comércio ambulante <u>é visto</u> como política compensatória, reservada a alguns grupos'",
-          "b) 'Há políticas que reconhecem a informalidade como exceção permanente do capitalismo'",
-          "c) 'Nessa concepção, 'gerenciar' a informalidade significa tolerá-la'",
-          "d) 'domesticar' a informalidade significa destinar ao comércio ambulante apenas alguns espaços na cidade'",
-          "e) 'quando, na verdade, <u>são</u> instrumentos de exclusão dos trabalhadores das ruas'"
-        ],
-        "correta": "a) 'o comércio ambulante é visto como política compensatória, reservada a alguns grupos'",
-        "explicacao": "Para reconhecer uma construção na voz passiva, pode-se pensar em duas formas mais comuns: 1) ser + verbo principal no particípio; 2) VTD + SE (pronome apassivador). Na alternativa A, fica evidente a construção verbo ser + particípio e, consequentemente, há voz passiva. O agente da ação verbal não está explicitado."
-      },
-      {
         "pergunta": "(CESGRANRIO / BNDES / Nível Superior / 2013) Na frase 'Não necessito dizer que, para mim, não há verdades indiscutíveis, embora acredite em determinados valores e princípios <u>que me parecem consistentes</u>.' (L. 6-7) podem ser identificados diferentes tipos de orações subordinadas (substantivas, adjetivas e adverbiais), que nela exercem distintas funções.<br>Uma oração com função de expressar uma noção adjetiva é também encontrada em:",
         "alternativas": [
           "a) 'Certamente porque não é fácil compreender certas questões, as pessoas tendem a aceitar algumas afirmações' (L. 1-2)",
           "b) 'É natural que isso aconteça, quando mais não seja porque as certezas nos dão segurança e tranquilidade.' (L. 3-5)",
           "c) 'No passado distante, quando os valores religiosos se impunham à quase totalidade das pessoas,' (L. 10-11)",
           "d) 'Os fatos demonstram que tanto pode ser como não.' (L. 35)",
-          "e) 'Uma comunidade <u>cujos princípios e normas mudassem a cada dia</u> seria caótica e, por isso mesmo, inviável.' (L. 40-41)"
+          "e) 'Uma comunidade cujos princípios e normas mudassem a cada dia seria caótica e, por isso mesmo, inviável.' (L. 40-41)"
         ],
         "correta": "e) 'Uma comunidade cujos princípios e normas mudassem a cada dia seria caótica e, por isso mesmo, inviável.' (L. 40-41)",
         "explicacao": "As orações subordinadas adjetivas levam esse nome porque equivalem a um adjetivo e exercem função sintática de adjunto adnominal. Referem-se a um substantivo antecedente e são introduzidas por um pronome relativo. Na letra E, o pronome relativo 'cujos' introduz a oração adjetiva."
@@ -17682,7 +17636,7 @@
         "pergunta": "(CESGRANRIO / Banco do Brasil / Escriturário / 2012) Um exemplo famoso disso foi o então auxiliar técnico do Brasil, Zagallo, que foi para a Copa do Mundo de (19)94 (a soma dá 13) dizendo que o Mundial ia terminar com o Brasil campeão devido a uma série de coincidências <u>envolvendo o número</u>.<br>A oração '<u>envolvendo o número</u>' pode ser substituída, sem prejuízo do sentido original, pela seguinte oração:",
         "alternativas": [
           "a) por envolver o número.",
-          "b) <u>que envolviam o número</u>.",
+          "b) que envolviam o número.",
           "c) se envolvessem o número.",
           "d) já que envolvem o número.",
           "e) quando envolveram o número."
@@ -17695,7 +17649,7 @@
         "alternativas": [
           "a) Olharam-se com cumplicidade.",
           "b) Barbearam-se todos antes da festa.",
-          "c) <u>Trata-se</u> de resolver questões econômicas.",
+          "c) Trata-se de resolver questões econômicas.",
           "d) Vendem-se artigos de qualidade naquela loja.",
           "e) Compra-se muita mercadoria em época de festas."
         ],
@@ -17711,7 +17665,7 @@
           "d) '<u>Você sai todo dia, por exemplo, pela mesma porta</u>.' (L. 12) – oração absoluta",
           "e) '<u>O hábito suja os olhos</u>...' (L. 21) – oração coordenada assindética"
         ],
-        "correta": "c) 'O campo visual da nossa rotina é como um vazio.' (L. 10-11) – oração principal",
+        "correta": "c) '<u>O campo visual da nossa rotina é como um vazio</u>.' (L. 10-11) – oração principal",
         "explicacao": "A classificação 'oração principal' só existe quando há, pelo menos, duas orações em um período. Neste caso, a frase é um período simples, com apenas uma oração. Portanto, a classificação correta seria 'oração absoluta'."
       },
       {
@@ -17747,7 +17701,7 @@
           "d) 'Mas essa possibilidade não é infinita, chega a um ponto que não tem retorno.' (parágrafo 6)",
           "e) 'Uma das propostas <u>para que</u> se possa evitar o tipping point é o reflorestamento.' (parágrafo 7)"
         ],
-        "correta": "a) 'Caso perca uma quantidade grande de árvores, a floresta recicla menos chuva, ficando mais suscetível a incêndios.' (parágrafo 4)",
+        "correta": "a) '<u>Caso</u> perca uma quantidade grande de árvores, a floresta recicla menos chuva, ficando mais suscetível a incêndios.' (parágrafo 4)",
         "explicacao": "'Caso' é um conectivo condicional, introduzindo uma oração subordinada adverbial condicional. As demais alternativas trazem sentido de tempo, causa, oposição e finalidade, respectivamente."
       },
       {
@@ -17819,7 +17773,7 @@
           "d) 'são de um ferro simbólico, <u>que</u> prende, constrange, restringe.' (parágrafo 8)",
           "e) 'os passarinhos <u>que</u> os porteiros guardam nas gaiolas, pendurados nas árvores.' (parágrafo 9)"
         ],
-        "correta": "c) 'Todos os dias, o porteiro coloca ali a cadeira para que ela se sente'. (parágrafo 8)",
+        "correta": "c) 'Todos os dias, o porteiro coloca ali a cadeira para <u>que</u> ela se sente'. (parágrafo 8)",
         "explicacao": "Ao dizer 'sem acumular função de retomar um antecedente', a banca pede para achar o 'que' que NÃO é pronome relativo. Isso ocorre apenas na letra C, na qual o 'que' é conjunção final, faz parte de uma locução conjuntiva que indica propósito ('para que')."
       },
       {
@@ -17831,7 +17785,7 @@
           "d) 'Elas são guardadas em uma espécie de carteira, <u>que</u> é criada quando o usuário se cadastra no software.' [espécie]",
           "e) 'Críticos afirmam que a moeda vive uma bolha <u>que</u> em algum momento deve estourar.' [bolha]"
         ],
-        "correta": "e) 'Críticos afirmam que a moeda vive uma bolha que em algum momento deve estourar.' [bolha]",
+        "correta": "e) 'Críticos afirmam que a moeda vive uma bolha <u>que</u> em algum momento deve estourar.' [bolha]",
         "explicacao": "O pronome relativo 'que' deve retomar o antecedente correto. Nas letras A, B, C e D, o 'que' retoma a palavra errada. Na letra E, o antecedente do pronome relativo 'que' é o substantivo feminino singular 'bolha'."
       },
       {
@@ -17843,7 +17797,7 @@
           "d) Ainda-<u>se</u> hesita diante da escolha entre habilidades medidas pelo QI e aquelas medidas pelo QA.",
           "e) Ao longo do tempo, verificam-<u>se</u> mudanças nas habilidades exigidas diante de novas maneiras de trabalhar."
         ],
-        "correta": "e) Ao longo do tempo, verificam-se mudanças nas habilidades exigidas diante de novas maneiras de trabalhar.",
+        "correta": "e) Ao longo do tempo, verificam-<u>se</u> mudanças nas habilidades exigidas diante de novas maneiras de trabalhar.",
         "explicacao": "No enunciado, o 'se' é pronome apassivador: 'Automatiza-se qualquer função' = 'qualquer função é automatizada'. O mesmo ocorre em 'verificam-se mudanças' = 'mudanças são verificadas'. As demais alternativas apresentam parte integrante de verbo pronominal ou índice de indeterminação do sujeito."
       },
       {
@@ -17855,7 +17809,7 @@
           "d) Minha mãe não <u>se</u> queixou de nada com ninguém.",
           "e) Falava-<u>se</u> na ferida de Virgínia como algo misterioso."
         ],
-        "correta": "a) A benzedeira se fartou com o bolo de fubá.",
+        "correta": "a) A benzedeira <u>se</u> fartou com o bolo de fubá.",
         "explicacao": "No enunciado, o pronome 'se' exerce a função de pronome reflexivo ('Anunciata mostrava a si própria como péssima cabeleireira'). Na letra A, 'se fartou' tem a ideia de que a benzedeira 'fartou/encheu A SI PRÓPRIA' de bolo. As demais alternativas são pronome apassivador, partícula expletiva ou parte integrante de verbo pronominal."
       },
       {
@@ -17867,7 +17821,7 @@
           "d) Aprende-<u>se</u> muito lendo textos literários de todos os gêneros.",
           "e) Os jovens mais cultos são os que <u>se</u> movem na direção dos livros."
         ],
-        "correta": "a) Lemos com compreensão, se conferimos sentido ao texto.",
+        "correta": "a) Lemos com compreensão, <u>se</u> conferimos sentido ao texto.",
         "explicacao": "No trecho do enunciado, o 'se' é um pronome reflexivo. A questão pede uma alternativa na qual o 'se' NÃO SEJA PRONOME (classe gramatical diferente). Na letra A, o 'se' é uma conjunção condicional. As demais alternativas apresentam pronomes (parte integrante de verbo pronominal ou pronome apassivador)."
       },
       {
@@ -17879,7 +17833,7 @@
           "d) 'mudanças na duração dos dias causadas por luminárias provocam confusão em relação à estação do ano em que <u>se</u> encontram.'",
           "e) 'Com o desenvolvimento tecnológico das lâmpadas LED (sigla em inglês para diodo emissor de luz), a iluminação artificial torna-<u>se</u> mais eficiente energeticamente'."
         ],
-        "correta": "a) 'e os mecanismos com os quais podemos minimizá-los têm pouquíssimo destaque se comparados aos de outros tipos de poluição.'",
+        "correta": "a) 'e os mecanismos com os quais podemos minimizá-los têm pouquíssimo destaque <u>se</u> comparados aos de outros tipos de poluição.'",
         "explicacao": "Na letra A, há uma ideia de 'condição', pois 'pouquíssimo destaque' é um aspecto que ocorre apenas quando temos a seguinte condição 'comparar aos outros tipos de poluição'. As demais alternativas apresentam 'se' como pronome apassivador ou parte integrante de verbo pronominal."
       },
       {
@@ -17903,7 +17857,7 @@
           "d) Os poemas, <u>textos de uma beleza sem igual</u>, encantam seus leitores.",
           "e) Colocou os óculos e, <u>caminhando pela sala</u>, revelou a beleza do poema."
         ],
-        "correta": "d) Os poemas, textos de uma beleza sem igual, encantam seus leitores.",
+        "correta": "d) Os poemas, <u>textos de uma beleza sem igual</u>, encantam seus leitores.",
         "explicacao": "Na frase original, o termo entre vírgulas é um aposto explicativo, que esclarece/desenvolve o segmento anterior 'minha avó'. Temos também aposto explicativo na letra D: 'textos de uma beleza sem igual' explica 'Os poemas'."
       },
       {
@@ -17927,7 +17881,7 @@
           "d) <u>Escrita noturna, método de Barbier</u>, não teve sucesso quando criado.",
           "e) <u>No Instituto Nacional para Jovens Cegos</u>, Braille desenvolveu seus estudos."
         ],
-        "correta": "d) Escrita noturna, método de Barbier, não teve sucesso quando criado.",
+        "correta": "d) <u>Escrita noturna, método de Barbier</u>, não teve sucesso quando criado.",
         "explicacao": "O termo 'oficial do Exército francês' é um aposto explicativo. O outro aposto explicativo está na letra D: 'método de Barbier' é um esclarecimento do que significa 'Escrita noturna'."
       },
       {
@@ -18075,18 +18029,6 @@
         "explicacao": "'Então' é um advérbio de curta extensão e pode ou não ser isolado entre vírgulas (vírgula facultativa). As demais alternativas separam incorretamente sujeito e verbo, ou verbo e complemento."
       },
       {
-        "pergunta": "(CESGRANRIO - Esc (BANRISUL)/BANRISUL/2023) A palavra destacada atende às exigências da norma-padrão da língua portuguesa em:",
-        "alternativas": [
-          "a) <u>A maioria das regras de convivência entre funcionários e gerentes deve seguir princípios éticos relacionados à missão da empresa.</u>",
-          "b) A multidão presente nas manifestações populares precisa seguir alguns princípios de segurança para que não <u>hajam</u> acidentes graves.",
-          "c) <u>Fui eu que levou</u> a maior punição do gerente de pessoal devido à descoberta de ocorrência de desfalque na instituição.",
-          "d) Mais de uma empresa de tecnologia <u>têm</u> procurado implementar pesquisas sobre formas de evitar a disseminação de fake news nas redes sociais.",
-          "e) O gerente, o diretor de pessoal e eu, por ordem dos proprietários da empresa, <u>foram</u> encarregados de fazer a seleção dos novos funcionários."
-        ],
-        "correta": "a) A maioria das regras de convivência entre funcionários e gerentes deve seguir princípios éticos relacionados à missão da empresa.",
-        "explicacao": "Em expressões partitivas (a maioria de), o verbo pode concordar com o núcleo do sujeito (maioria) ou com o determinante (regras). Ambas as formas são corretas."
-      },
-      {
         "pergunta": "(CESGRANRIO - Esc BB/BB/Agente Comercial/2023) De acordo com as regras de concordância verbal da norma-padrão da língua portuguesa, a palavra destacada está empregada corretamente em:",
         "alternativas": [
           "a) No mundo dominado pela tecnologia, <u>conferem-se</u> aos softwares de manipulação de dados importante papel no processo de controle da informação.",
@@ -18095,7 +18037,7 @@
           "d) Para identificar se os vídeos falsos apresentam cortes entre uma palavra e outra, ou outros defeitos de edição, <u>necessitam-se</u> de instrumentos sofisticados de diagnóstico tecnológico.",
           "e) Uma das formas de identificar a manipulação de vídeos é considerar o contexto, para <u>avaliarem-se</u>, com muito cuidado e precisão, se as falas dos personagens mantêm coerência com a realidade."
         ],
-        "correta": "c) Ao receber algum vídeo suspeito de deep fake, recomendam-se alguns cuidados especiais, como a análise do rosto e dos lábios, para identificar se eles se movem em conjunto com o que é falado.",
+        "correta": "c) Ao receber algum vídeo suspeito de deep fake, <u>recomendam-se</u> alguns cuidados especiais, como a análise do rosto e dos lábios, para identificar se eles se movem em conjunto com o que é falado.",
         "explicacao": "Temos voz passiva: 'alguns cuidados são recomendados'. Nas demais: a) 'confere-se' (concordância com 'papel'); b) 'atribui-se' (concordância com 'dependência'); d) 'necessita-se' (VTI+SE, sujeito indeterminado); e) 'avaliar-se' (sujeito oracional, verbo invariável)."
       },
       {
@@ -18107,7 +18049,7 @@
           "d) Informações qualificadas aos usuários do sistema bancário são essenciais para que se <u>reduzam</u> as tentativas de fraude relacionadas ao uso do cartão de crédito e demais serviços bancários.",
           "e) Um conjunto de bancos de investimento, entre os principais do país, <u>decidiram</u> que as regras de concessão de empréstimo para pessoas carentes deveriam ser relativizadas."
         ],
-        "correta": "d) Informações qualificadas aos usuários do sistema bancário são essenciais para que se reduzam as tentativas de fraude relacionadas ao uso do cartão de crédito e demais serviços bancários.",
+        "correta": "d) Informações qualificadas aos usuários do sistema bancário são essenciais para que se <u>reduzam</u> as tentativas de fraude relacionadas ao uso do cartão de crédito e demais serviços bancários.",
         "explicacao": "Temos voz passiva: 'para que as tentativas sejam reduzidas'. As demais: a) 'identificaram-se' (plural); b) 'enviem' (plural); c) 'têm' (plural); e) 'decidiu' (singular com 'conjunto')."
       },
       {
@@ -18119,7 +18061,7 @@
           "d) <u>Destruiu-se</u> os sonhos de viver uma vida melhor.",
           "e) Em outros tempos, <u>confiavam-se</u> mais nas pessoas."
         ],
-        "correta": "c) O homem acostuma-se às adversidades.",
+        "correta": "c) O homem <u>acostuma-se</u> às adversidades.",
         "explicacao": "O sujeito é singular ('O homem'), então o verbo naturalmente fica no singular. As demais: a) 'necessita-se' (VTI+SE); b) 'costumam' (concordância com 'pessoas'); d) 'destruíram-se' (voz passiva, plural); e) 'confiava-se' (VTI+SE)."
       },
       {
@@ -18131,7 +18073,7 @@
           "d) Nas lojas virtuais de grandes empresas de varejo, <u>atendem-se</u> a consumidores de todas as regiões do país, tendo em vista a facilidade de acesso e de entrega.",
           "e) Com base nas estatísticas de reclamações nas instituições de proteção aos consumidores, <u>avaliam-se</u> que as empresas de telefonia estejam à frente nas listas de insatisfação."
         ],
-        "correta": "b) De acordo com os estudiosos da área de tecnologia e consumo, dividem-se os tipos de obsolescência em perspectiva e programada.",
+        "correta": "d) Nas lojas virtuais de grandes empresas de varejo, <u>atendem-se</u> a consumidores de todas as regiões do país, tendo em vista a facilidade de acesso e de entrega.",
         "explicacao": "Temos voz passiva: 'os tipos SÃO DIVIDIDOS'. As demais: a) 'precisa-se' (VTI+SE); c) 'constatou-se' (concordância com 'o hábito'); d) 'atende-se' (VTI+SE); e) 'avalia-se' (sujeito oracional)."
       },
       {
@@ -18143,7 +18085,7 @@
           "d) Para incrementar o comércio eletrônico, <u>anuncia-se</u> permanentemente produtos que interessam ao consumidor, com base na análise das preferências.",
           "e) Inúmeros dados pessoais para a elaboração de um mapeamento das características e dos gostos dos usuários <u>tem</u> sido solicitados por sites suspeitos."
         ],
-        "correta": "a) A maior parte dos canais de streaming identificam as preferências dos internautas por filmes de romance, terror ou comédia.",
+        "correta": "a) A maior parte dos canais de streaming <u>identificam</u> as preferências dos internautas por filmes de romance, terror ou comédia.",
         "explicacao": "Em expressões partitivas, o verbo pode concordar com o determinante ('dos canais'). As demais: b) 'atribui-se' (concordância com 'a decisão'); c) 'apresenta' (concordância com '1%'); d) 'anunciam-se' (voz passiva, plural); e) 'têm' (acento diferencial de número)."
       },
       {
@@ -18155,7 +18097,7 @@
           "d) <u>Surge</u>, quando menos se espera, novos trabalhos para fazer.",
           "e) <u>Pesquisam-se</u> novas fórmulas de vacinas mais duráveis."
         ],
-        "correta": "e) Pesquisam-se novas fórmulas de vacinas mais duráveis.",
+        "correta": "e) <u>Pesquisam-se</u> novas fórmulas de vacinas mais duráveis.",
         "explicacao": "Temos voz passiva: 'fórmulas são pesquisadas'. As demais: a) 'foram' (plural); b) 'gostam' (plural); c) 'deram' (concordância com 'horas'); d) 'surgem' (plural com 'trabalhos')."
       },
       {
@@ -18167,7 +18109,7 @@
           "d) Nenhum de nós <u>estamos</u> preparados para a responsabilidade daquele cargo.",
           "e) Mais de um indicador <u>são</u> usados para a seleção dos profissionais durante as entrevistas."
         ],
-        "correta": "c) No futuro, a maioria das tarefas poderão ser realizadas por algoritmos.",
+        "correta": "c) No futuro, a maioria das tarefas <u>poderão</u> ser realizadas por algoritmos.",
         "explicacao": "Em expressões partitivas, o verbo pode concordar com o determinante ('tarefas'). As demais: a) 'restavam' (plural); b) 'elaboro' (concordância com 'eu'); d) 'está' (singular com 'nenhum'); e) 'é' (singular com 'mais de um')."
       },
       {
@@ -18179,7 +18121,7 @@
           "d) <u>Consumia-se</u> bebidas dentro dos automóveis, sobretudo quando se queria o anonimato.",
           "e) Diolino foi, em 1968, um pioneiro na arte de <u>produzirem</u> batidas de coco e de limão."
         ],
-        "correta": "c) Eram os fregueses de Diolino privilegiados porque usufruíam de uma bebida especial.",
+        "correta": "c) <u>Eram</u> os fregueses de Diolino privilegiados porque usufruíam de uma bebida especial.",
         "explicacao": "O sujeito está no plural ('os fregueses') e o verbo deve ficar no plural 'ERAM'. As demais: a) 'chegou' (singular); b) 'surgiram' (plural); d) 'consumiam-se' (voz passiva, plural); e) 'produzir' (infinitivo impessoal)."
       },
       {
@@ -18191,7 +18133,7 @@
           "d) <u>Deve existir</u> muitos eleitores em dúvida.",
           "e) Daqui <u>há</u> dez anos, o país estará em melhor situação."
         ],
-        "correta": "a) Houve intensos debates durante a campanha.",
+        "correta": "a) <u>Houve</u> intensos debates durante a campanha.",
         "explicacao": "O verbo 'haver' com sentido de existir é impessoal e permanece na 3ª pessoa do singular. As demais: b) 'houve'; c) 'faz'; d) 'devem existir'; e) 'daqui a dez anos' (preposição, não verbo)."
       },
       {
@@ -18203,7 +18145,7 @@
           "d) Os Estados Unidos e alguns países europeus <u>vem</u> investindo nas últimas décadas em programas de observação de asteroides potencialmente perigosos.",
           "e) O crescimento pode melhorar os diversos dilemas do mercado de trabalho no Brasil, mas não <u>vão</u> resolver a situação econômica a médio prazo."
         ],
-        "correta": "a) O Brasil tem frutas para todos os gostos, mas outros produtos também são importantes nesses tempos em que se valorizam as propriedades funcionais dos alimentos.",
+        "correta": "a) O Brasil tem frutas para todos os gostos, mas outros produtos também são importantes nesses tempos em que se <u>valorizam</u> as propriedades funcionais dos alimentos.",
         "explicacao": "Temos voz passiva sintética: 'as propriedades SÃO VALORIZADAS'. As demais: b) 'têm'; c) 'prometem' (sujeito composto); d) 'vêm'; e) 'vai' (sujeito 'o crescimento')."
       },
       {
@@ -18215,7 +18157,7 @@
           "d) Em centros com grandes aglomerações populacionais, <u>realiza-se</u> negócios nacionais e internacionais, além de um atendimento bastante diversificado.",
           "e) Em todos os estudos geopolíticos, <u>considera-se</u> as cidades globais como verdadeiros polos de influência internacional."
         ],
-        "correta": "c) Há quase duzentos anos, atribuem-se às cidades a responsabilidade de motor propulsor do desenvolvimento e a condição de lugar privilegiado para os negócios e a cultura.",
+        "correta": "c) Há quase duzentos anos, <u>atribuem-se</u> às cidades a responsabilidade de motor propulsor do desenvolvimento e a condição de lugar privilegiado para os negócios e a cultura.",
         "explicacao": "Temos sujeito paciente composto ('responsabilidade e condição'), portanto o verbo no plural. As demais: a) 'confere-se' (singular); b) 'classificaram-se' (plural); d) 'realizam-se' (plural); e) 'consideram-se' (plural)."
       },
       {
@@ -18227,7 +18169,7 @@
           "d) Para detectar as consequências mais prejudiciais da guerra virtual pela informação, <u>necessitam-se</u> de estudos mais aprofundados.",
           "e) Se o crescimento das redes sociais assumir uma proporção incontrolável, é aconselhável que se <u>estabeleça</u> novas restrições de utilização pelos jovens."
         ],
-        "correta": "c) Para atender às demandas dos usuários de celulares, é preciso que se destinem à pesquisa tecnológica muitos milhões de dólares.",
+        "correta": "c) Para atender às demandas dos usuários de celulares, é preciso que se <u>destinem</u> à pesquisa tecnológica muitos milhões de dólares.",
         "explicacao": "Temos voz passiva: 'muitos milhões sejam destinados'. As demais: a) 'promovam' (plural); b) 'suspeite' (VTI+SE, singular); d) 'necessita-se' (VTI+SE, singular); e) 'estabeleçam' (plural)."
       },
       {
@@ -18239,7 +18181,7 @@
           "d) Os imigrantes vieram de Lisboa porque lá não <u>haviam</u> empregos.",
           "e) Os portugueses gostariam de que <u>houvesse</u> mais ofertas de trabalho."
         ],
-        "correta": "e) Os portugueses gostariam de que houvesse mais ofertas de trabalho.",
+        "correta": "e) Os portugueses gostariam de que <u>houvesse</u> mais ofertas de trabalho.",
         "explicacao": "O verbo 'haver' com sentido de existir é impessoal e fica no singular. As demais: a) 'haviam' (auxiliar, flexiona); b) 'houvesse' (singular); c) 'haveria de haver' (singular); d) 'havia' (singular)."
       },
       {
@@ -18251,7 +18193,7 @@
           "d) O enfrentamento dos principais problemas ambientais, sociais e econômicos decorrentes do manejo inadequado dos resíduos sólidos <u>devem</u> ser iniciados imediatamente.",
           "e) Os avanços obtidos pelo mundo na construção de uma agenda global para enfrentar a explosão urbana planetária em 2050 <u>devem</u> ser valorizados."
         ],
-        "correta": "e) Os avanços obtidos pelo mundo na construção de uma agenda global para enfrentar a explosão urbana planetária em 2050 devem ser valorizados.",
+        "correta": "e) Os avanços obtidos pelo mundo na construção de uma agenda global para enfrentar a explosão urbana planetária em 2050 <u>devem</u> ser valorizados.",
         "explicacao": "O núcleo do sujeito está no plural ('avanços'), portanto o verbo no plural. As demais: a) 'tem' (singular); b) 'tem' (singular); c) 'pode' (singular); d) 'deve' (singular)."
       },
       {
@@ -18263,7 +18205,7 @@
           "d) Segundo a Lei de Crimes Ambientais brasileira, <u>destinam-se</u> às infrações uma penalização rígida, embora o país ainda seja pouco operante na fiscalização e na apuração dos crimes.",
           "e) Para atender ao regulamento ambiental relativo às usinas eólicas, <u>exigem-se</u> a ausência de radiação eletromagnética e o baixo impacto sonoro das turbinas na vizinhança."
         ],
-        "correta": "e) Para atender ao regulamento ambiental relativo às usinas eólicas, exigem-se a ausência de radiação eletromagnética e o baixo impacto sonoro das turbinas na vizinhança.",
+        "correta": "e) Para atender ao regulamento ambiental relativo às usinas eólicas, <u>exigem-se</u> a ausência de radiação eletromagnética e o baixo impacto sonoro das turbinas na vizinhança.",
         "explicacao": "Temos voz passiva com sujeito composto singular: 'a ausência e o baixo impacto são exigidos'. As demais: a) 'atribui-se' (singular com 'tarefa'); b) 'assiste-se' (VTI+SE, singular); c) 'aplica-se' (singular); d) 'destina-se' (singular)."
       },
       {
@@ -18275,7 +18217,7 @@
           "d) <u>É</u> demais as lembranças que nos corroem ao envelhecermos.",
           "e) <u>Apreendeu-se</u>, nas ondas do mar, as lembranças do velho."
         ],
-        "correta": "b) O mar tem respostas para nossas indagações.",
+        "correta": "b) O mar <u>tem</u> respostas para nossas indagações.",
         "explicacao": "O núcleo é singular ('mar') e o verbo fica no singular. As demais: a) 'devia haver'; c) 'faz'; d) 'são'; e) 'apreenderam-se'."
       },
       {
@@ -18287,7 +18229,7 @@
           "d) <u>Constitui</u> uma forma de violência as desigualdades sociais.",
           "e) <u>É</u> de coisas sem utilidade os dejetos dos lixões."
         ],
-        "correta": "c) Deve haver muitas pessoas que trabalham nos lixões.",
+        "correta": "c) <u>Deve haver</u> muitas pessoas que trabalham nos lixões.",
         "explicacao": "Na locução verbal com 'haver' impessoal, o auxiliar fica no singular. As demais: a) 'existem'; b) 'joguem'; d) 'constituem'; e) 'são'."
       },
       {
@@ -18323,7 +18265,7 @@
           "d) A uma dezena de metros, olhos curiosos <u>espreitavam</u> o intruso montando o caniço.",
           "e) A uma dezena de metros, olhos curiosos <u>deleitavam-se com</u> o intruso a montar seu caniço."
         ],
-        "correta": "c) A uma dezena de metros, olhos curiosos assistiam o intruso montar o caniço.",
+        "correta": "c) A uma dezena de metros, olhos curiosos <u>assistiam</u> o intruso montar o caniço.",
         "explicacao": "O verbo 'assistir' no sentido de 'ver/presenciar' é transitivo indireto e exige a preposição 'a'. Logo, a forma correta é 'assistiam AO intruso'. As demais alternativas apresentam verbos transitivos diretos ou adequados."
       },
       {
@@ -18335,7 +18277,7 @@
           "d) Nas lojas para turistas, <u>sobressaem</u> anéis e pulseiras.",
           "e) A Zona Portuária <u>necessitava</u> de muitas benfeitorias."
         ],
-        "correta": "a) O cenário atual mostra um cenário bem diferente.",
+        "correta": "a) O cenário atual <u>mostra</u> um cenário bem diferente.",
         "explicacao": "O verbo 'concentrar' no sentido de 'acumular' é transitivo direto. 'Mostrar' também é transitivo direto. As demais: b) verbo de ligação; c) VTI ('confiar em'); d) intransitivo; e) VTI ('necessitar de')."
       },
       {
@@ -18347,7 +18289,7 @@
           "d) O ato de pesquisar <u>envolve ao</u> trabalho de coleta de dados pelos estudiosos, resultando em benefícios para a ciência.",
           "e) O escritor <u>afeiçoou-se ao</u> estudo da palavra, ao escutar, ainda nos primeiros anos de sua vida, as histórias lidas pela mãe."
         ],
-        "correta": "e) O escritor afeiçoou-se ao estudo da palavra, ao escutar, ainda nos primeiros anos de sua vida, as histórias lidas pela mãe.",
+        "correta": "e) O escritor <u>afeiçoou-se ao</u> estudo da palavra, ao escutar, ainda nos primeiros anos de sua vida, as histórias lidas pela mãe.",
         "explicacao": "'Afeiçoar-se' é VTI e exige a preposição 'a' ('afeiçoou-se A + O estudo = AO estudo'). As demais: a) 'aprovou as' (VTD); b) 'costumam diminuir' (VTD); c) 'lembrou-se DE que' (faltou preposição); d) 'envolve o' (VTD)."
       },
       {
@@ -18359,7 +18301,7 @@
           "d) Perdoo <u>a</u> todos os vilões dos romances: sem vilões, sem histórias.",
           "e) Com um livro na cabeceira, quero chegar <u>em</u> casa o quanto antes."
         ],
-        "correta": "d) Perdoo a todos os vilões dos romances: sem vilões, sem histórias.",
+        "correta": "d) Perdoo <u>a</u> todos os vilões dos romances: sem vilões, sem histórias.",
         "explicacao": "'Perdoar' pode ser VTI com preposição 'a' ou VTD. As demais: a) 'descuidar-se DE'; b) 'informei-o de' (erro do 'lhe' com 'de'); c) 'implica' (VTD, sem preposição); e) 'chegar A' (preposição correta, não 'em')."
       },
       {
@@ -18371,7 +18313,7 @@
           "d) O hormônio chamado dopamina é responsável por causar sensações de prazer <u>que</u> levam as pessoas a se sentirem recompensadas.",
           "e) As pessoas, na maioria das vezes, gastam muito mais do que o seu orçamento permite em aparelhos <u>que</u> elas não necessitam."
         ],
-        "correta": "e) As pessoas, na maioria das vezes, gastam muito mais do que o seu orçamento permite em aparelhos que elas não necessitam.",
+        "correta": "e) As pessoas, na maioria das vezes, gastam muito mais do que o seu orçamento permite em aparelhos <u>que</u> elas não necessitam.",
         "explicacao": "O verbo 'necessitar' é VTI e exige a preposição 'de' ('necessitar DE algo'). Portanto, a forma correta seria 'aparelhos DE que elas não necessitam'. As demais alternativas apresentam verbos transitivos diretos, que não exigem preposição."
       },
       {
@@ -18383,7 +18325,7 @@
           "d) O mais importante papel <u>que</u> a energia eólica desempenhou na história da humanidade foi o transporte marítimo.",
           "e) A mortandade de aves <u>que</u> os analistas relacionam às hélices das grandes turbinas é uma das desvantagens dos parques eólicos."
         ],
-        "correta": "b) A força cinética que os pesquisadores se referem é produzida por geradores elétricos associados ao eixo de cata-ventos.",
+        "correta": "b) A força cinética <u>que</u> os pesquisadores se referem é produzida por geradores elétricos associados ao eixo de cata-ventos.",
         "explicacao": "O verbo 'referir-se' é VTI e exige a preposição 'a' ('referir-se A algo'). A forma correta seria 'A força cinética A que os pesquisadores se referem'. As demais alternativas apresentam verbos transitivos diretos."
       },
       {
@@ -18395,7 +18337,7 @@
           "d) O guia <u>que</u> simpatizamos estará conosco no próximo passeio.",
           "e) O funcionário <u>cujo</u> nome não me lembro recuperou minha bagagem."
         ],
-        "correta": "c) A passagem cuja confirmação está pendente terá de ser trocada.",
+        "correta": "c) A passagem <u>cuja</u> confirmação está pendente terá de ser trocada.",
         "explicacao": "As demais alternativas apresentam erros de regência: a) 'de que gosto'; b) 'de que dispomos'; d) 'com que simpatizamos'; e) 'de cujo nome não me lembro'."
       },
       {
@@ -18407,7 +18349,7 @@
           "d) A população não raro <u>esquece dos</u> menos favorecidos.",
           "e) É importante <u>desejarmos ao</u> fim da pobreza."
         ],
-        "correta": "c) Todos aspiram a uma vida mais justa.",
+        "correta": "c) Todos <u>aspiram a</u> uma vida mais justa.",
         "explicacao": "'Aspirar' com sentido de 'desejar' é VTI e exige a preposição 'a'. As demais: a) 'implica' (VTD, sem preposição); b) 'assistir os' (VTD, sem preposição); d) 'esquece os' (VTD, sem preposição); e) 'desejar o' (VTD, sem preposição)."
       },
       {
@@ -18419,7 +18361,7 @@
           "d) Não <u>duvidava que</u> o pai conhecesse bem o mar.",
           "e) Santiago Kovadloff <u>queria muito bem ao</u> filho."
         ],
-        "correta": "e) Santiago Kovadloff queria muito bem ao filho.",
+        "correta": "e) Santiago Kovadloff <u>queria muito bem ao</u> filho.",
         "explicacao": "'Querer' no sentido de 'estimar/querer bem a' é VTI e exige a preposição 'a'. As demais: a) 'aspirava ao' (VTI); b) 'lembrou-se DE que'; c) 'preferia o mar AO rio'; d) 'duvidava DE que'."
       },
       {
@@ -18431,7 +18373,7 @@
           "d) <u>Esquecemos das</u> lições que aprendemos antes.",
           "e) Lembrar os erros só pode <u>interessar aos</u> adversários."
         ],
-        "correta": "e) Lembrar os erros só pode interessar aos adversários.",
+        "correta": "e) Lembrar os erros só pode <u>interessar aos</u> adversários.",
         "explicacao": "O verbo 'interessar' é VTI e exige a preposição 'a'. As demais: a) 'abraçaram a' (VTD); b) 'ajudou o' (VTD); c) 'custou a'; d) 'esquecemos as' (VTD)."
       },
       {
@@ -18443,7 +18385,7 @@
           "d) não alguma coisa <u>sem a qual</u> as pessoas confiem.",
           "e) não alguma coisa <u>pela qual</u> as pessoas confiem."
         ],
-        "correta": "b) não alguma coisa na qual as pessoas confiem.",
+        "correta": "b) não alguma coisa <u>na qual</u> as pessoas confiem.",
         "explicacao": "O verbo 'confiar' exige a preposição 'em' ('confiar EM algo'). A preposição 'em' deve ser deslocada para antes do pronome relativo 'a qual', resultando em 'em + a qual = na qual'."
       },
       {
@@ -18455,20 +18397,8 @@
           "d) 'Por outro lado, como a vida muda e a mudança é inerente à existência, <u>impedir</u> a mudança é impossível'.",
           "e) 'Daí resulta que a sociedade termina por <u>aceitar</u> as mudanças,'."
         ],
-        "correta": "a) 'Certamente porque não é fácil compreender certas questões, as pessoas tendem a aceitar algumas afirmações como verdades indiscutíveis'.",
+        "correta": "a) 'Certamente porque não é fácil compreender certas questões, as pessoas <u>tendem a</u> aceitar algumas afirmações como verdades indiscutíveis'.",
         "explicacao": "O verbo 'tender' é VTI e exige a preposição 'a'. As demais alternativas: b) 'introduzir' (VTD); c) 'reafirmar' (VTD); d) 'impedir' (VTD); e) 'aceitar' (VTD)."
-      },
-      {
-        "pergunta": "(CESGRANRIO / Transpetro / Téc. de Adm. / 2012) De acordo com a norma-padrão, a frase que contém desvio em termos de regência é:",
-        "alternativas": [
-          "a) Assistiram <u>ao</u> jogo milhares de pessoas.",
-          "b) O funcionário visou o passaporte do professor.",
-          "c) A aeromoça procedeu <u>à</u> chamada dos passageiros.",
-          "d) O patrão deixou de pagar o empregado na sexta-feira.",
-          "e) O estudante de Direito aspirava <u>à</u> carreira diplomática."
-        ],
-        "correta": "d) O patrão deixou de pagar o empregado na sexta-feira.",
-        "explicacao": "O verbo 'pagar' é VTI e exige a preposição 'a' ('pagar AO empregado'), pois quem paga, paga algo A alguém. As demais alternativas estão corretas."
       },
       {
         "pergunta": "(CESGRANRIO / Banco do Brasil / Escriturário / 2012) A frase em que a presença ou ausência da preposição está de acordo com a norma-padrão é:",
@@ -18479,7 +18409,7 @@
           "d) A necessidade <u>que</u> ele viesse me ajudar me fez chamá-lo.",
           "e) Às dez horas em ponto, estarei <u>à</u> sua casa."
         ],
-        "correta": "b) Preciso de que me arranjem um emprego.",
+        "correta": "b) <u>Preciso de que</u> me arranjem um emprego.",
         "explicacao": "O verbo 'precisar' exige a preposição 'de'. As demais: a) 'certeza DE que'; c) 'Convidei A Maria' (VTD, sem crase); d) 'necessidade DE que'; e) 'estarei NA sua casa' (preposição 'em')."
       },
       {
@@ -18491,7 +18421,7 @@
           "d) Parte da população é <u>sensível para</u> a pobreza.",
           "e) Vários dejetos são <u>inúteis para com</u> a reutilização."
         ],
-        "correta": "a) Os pobres são ávidos por melhores condições de vida.",
+        "correta": "a) Os pobres são <u>ávidos por</u> melhores condições de vida.",
         "explicacao": "O adjetivo 'ávido' exige a preposição 'por'. As demais: b) 'desejo de'; c) 'orgulho de'; d) 'sensível a'; e) 'inúteis para'."
       },
       {
@@ -18503,7 +18433,7 @@
           "d) Antigamente era usado esse conceito, <u>do qual</u> as ciências sociais hoje discordam.",
           "e) Antigamente era usado esse conceito, <u>para o qual</u> as ciências sociais hoje discordam."
         ],
-        "correta": "d) Antigamente era usado esse conceito, do qual as ciências sociais hoje discordam.",
+        "correta": "d) Antigamente era usado esse conceito, <u>do qual</u> as ciências sociais hoje discordam.",
         "explicacao": "O verbo 'discordar' exige a preposição 'de' ('discordar DE algo'). A preposição deve ser deslocada para antes do pronome relativo, resultando em 'de + o qual = do qual'."
       },
       {
@@ -18515,7 +18445,7 @@
           "d) A necessidade <u>que</u> ele viesse me ajudar me fez chamá-lo.",
           "e) Às dez horas em ponto, estarei <u>à</u> sua casa."
         ],
-        "correta": "b) Preciso de que me arranjem um emprego.",
+        "correta": "b) <u>Preciso de que</u> me arranjem um emprego.",
         "explicacao": "O substantivo 'certeza' exige a preposição 'de' ('certeza DE que'), e 'necessidade' também exige a preposição 'de'. O verbo 'convidar' é VTD, não exige preposição. 'Estar' exige a preposição 'em' ('na sua casa')."
       },
       {
@@ -18539,7 +18469,7 @@
           "d) O conjunto de valores, individuais ou coletivos, que orienta as relações sociais deve garantir o cumprimento daquilo que é esperado por toda <u>à comunidade</u>.",
           "e) Os indivíduos estabelecem a principal meta de suas vidas, a fim de alcançar <u>à realização</u> de seus sonhos ao final de seu percurso."
         ],
-        "correta": "a) A conclusão dos projetos da empresa, durante o ano de 2020, foi realizada à custa de muito empenho por parte dos empreendedores e dos funcionários especializados.",
+        "correta": "a) A conclusão dos projetos da empresa, durante o ano de 2020, foi realizada <u>à custa de</u> muito empenho por parte dos empreendedores e dos funcionários especializados.",
         "explicacao": "'À custa de' é locução de base feminina, portanto o acento grave é obrigatório. Nas demais: b) não há crase antes de verbo; c) não havia artigo ('a diversas situações'); d) apenas artigo, sem preposição; e) apenas artigo, sem preposição."
       },
       {
@@ -18551,7 +18481,7 @@
           "d) Ele queria ensinar <u>à todos</u> os alunos o seu sistema de escrita.",
           "e) Todos estavam <u>à espera</u> de que o valor de Braille fosse reconhecido."
         ],
-        "correta": "e) Todos estavam à espera de que o valor de Braille fosse reconhecido.",
+        "correta": "e) Todos estavam <u>à espera</u> de que o valor de Braille fosse reconhecido.",
         "explicacao": "'À espera de' é locução de base feminina, portanto o acento grave é obrigatório. Nas demais: a) não há crase diante de verbo; b) não há crase diante de palavra masculina; c) não há preposição ('a oficialização' é apenas artigo); d) não há crase diante de palavra masculina ('todos')."
       },
       {
@@ -18563,7 +18493,7 @@
           "d) Os gerentes responsáveis por comandar o sistema bancário correspondem <u>à uma</u> categoria muito qualificada de funcionários, porque precisam ter uma formação atualizada na área tecnológica.",
           "e) Os limites de valores a serem estabelecidos para <u>à abertura</u> de contas bancárias foram ampliados, garantindo maior facilidade para as pessoas que têm menos recursos disponíveis."
         ],
-        "correta": "b) A implantação de uma nova modalidade de transferência bancária está relacionada à dupla preocupação do governo com a agilidade das movimentações e o progressivo processo de redução da desbancarização da população.",
+        "correta": "b) A implantação de uma nova modalidade de transferência bancária está relacionada <u>à dupla</u> preocupação do governo com a agilidade das movimentações e o progressivo processo de redução da desbancarização da população.",
         "explicacao": "Temos fusão de preposição exigida pelo verbo com artigo definido feminino: 'relacionada A + A dupla preocupação = À dupla preocupação'. As demais: a) falta artigo ('acesso a diversas funcionalidades'); c) não há crase diante de verbo; d) crase proibida diante de 'uma'; e) 'para a abertura' (apenas artigo)."
       },
       {
@@ -18575,7 +18505,7 @@
           "d) O sucesso de uma empresa deve ser atribuído <u>a gestores</u> competentes.",
           "e) O uso de recursos digitais levou os jovens estudiosos <u>a uma</u> nova forma de aprendizagem em diferentes áreas."
         ],
-        "correta": "b) A divulgação do concurso levou muitas pessoas a se candidatarem a vaga mais concorrida na empresa.",
+        "correta": "b) A divulgação do concurso levou muitas pessoas a se candidatarem <u>a vaga</u> mais concorrida na empresa.",
         "explicacao": "'Candidatar-se' pede preposição 'A'; há artigo definido feminino 'A' diante de 'vaga'. Por isso, ocorre a fusão 'A + A = À'. Nas demais: a) não há crase diante de verbo; c) diante de palavra masculina; d) diante de palavra masculina; e) com artigo indefinido 'uma'."
       },
       {
@@ -18587,7 +18517,7 @@
           "d) O parque ecológico localiza-se <u>à três</u> quilômetros daqui.",
           "e) <u>À partir</u> de hoje, não acumularei mais produtos supérfluos."
         ],
-        "correta": "a) É preciso estar atento às coisas boas da vida.",
+        "correta": "a) É preciso estar atento <u>às</u> coisas boas da vida.",
         "explicacao": "O adjetivo 'atento' exige preposição A ('atento A algo'); há artigo feminino 'as' ('as coisas'). Logo, ocorre a fusão 'a + as = às'. Nas demais: b) 'dia a dia' (entre palavras repetidas); c) 'citar' não pede preposição; d) 'a três' (apenas preposição); e) 'a partir de' (não há crase antes de verbo)."
       },
       {
@@ -18599,7 +18529,7 @@
           "d) O efeito dos fatores climáticos sobre o lixo eletrônico leva <u>à liberação</u> de componentes tóxicos nas águas, na atmosfera e no solo.",
           "e) Os países desenvolvidos multam os fabricantes por produtos que têm vida útil reduzida, o que os torna temerosos <u>à leis</u> mais severas."
         ],
-        "correta": "d) O efeito dos fatores climáticos sobre o lixo eletrônico leva à liberação de componentes tóxicos nas águas, na atmosfera e no solo.",
+        "correta": "d) O efeito dos fatores climáticos sobre o lixo eletrônico leva <u>à liberação</u> de componentes tóxicos nas águas, na atmosfera e no solo.",
         "explicacao": "Temos fusão de preposição com artigo: 'leva A + A liberação = À liberação'. As demais: a) não há crase antes de verbo; b) crase proibida diante de 'uma'; c) falta artigo ('a regras'); e) falta artigo ('a leis')."
       },
       {
@@ -18611,7 +18541,7 @@
           "d) ainda fiel <u>à velha</u> técnica",
           "e) ainda fiel <u>à técnica</u> de sempre"
         ],
-        "correta": "b) ainda fiel à toda técnica",
+        "correta": "b) ainda fiel <u>à toda</u> técnica",
         "explicacao": "É proibido o uso de crase antes de pronome indefinido 'toda'. Na letra A, a crase é possível com o pronome demonstrativo 'aquela' (fiel A + Aquela = fiel Àquela). Na letra C, a crase é facultativa antes de pronome possessivo adjetivo. Nas letras D e E, a crase é obrigatória (fiel A + A técnica = fiel À técnica)."
       },
       {
@@ -18642,7 +18572,7 @@
         "pergunta": "(CESGRANRIO - Esc (BANRISUL)/BANRISUL/2023) Um trecho do texto que apresenta uma definição de ética é",
         "alternativas": [
           "a) 'Ao nascer, o homem já se defronta com um conjunto de regras, normas e valores aceitos em seu grupo social.'",
-          "b) '<u>A ética é um conjunto de princípios e disposições cujo objetivo é balizar as ações humanas.</u>'",
+          "b) 'A ética é um conjunto de princípios e disposições cujo objetivo é balizar as ações humanas.'",
           "c) 'As empresas precisam desenvolver-se de tal forma que a conduta ética de seus integrantes, bem como os valores e convicções primários da organização, se tornem parte de sua cultura.'",
           "d) 'Muitos exemplos poderiam ser citados de empresas que estão começando a valorizar e a alertar seus funcionários sobre a ética.'",
           "e) 'É da máxima importância que seu conteúdo seja refletido nas atitudes das pessoas a que se dirige e encontre respaldo na alta administração da empresa.'"
@@ -18695,7 +18625,7 @@
           "d) Os restos mortais de Braille <u>ainda</u> estão no Panthéon.",
           "e) A reglete <u>ainda</u> é usada por deficientes visuais."
         ],
-        "correta": "a) Louis Braille criou um método revolucionário e ainda era excelente pianista.",
+        "correta": "a) Louis Braille criou um método revolucionário e <u>ainda</u> era excelente pianista.",
         "explicacao": "No enunciado, o 'ainda' tem sentido aditivo ('além disso'). O mesmo uso ocorre na letra A: 'criou um método revolucionário E AINDA (além disso) era excelente pianista'. Nas demais, 'ainda' tem sentido de tempo."
       },
       {
@@ -18703,7 +18633,7 @@
         "alternativas": [
           "a) 'Segundo estudo de uma empresa de segurança, 65% dos brasileiros ignoram a sua existência e 71% não reconhecem quando um vídeo foi editado digitalmente usando essa técnica.'",
           "b) 'O que muita gente não sabe, porém, é que esse tipo de golpe, além de manipular vídeos com celebridades e políticos famosos, também prejudica empresas e cidadãos comuns, que podem ser envolvidos em fraudes de identidade e extorsões.'",
-          "c) '<u>A prática costuma utilizar um vídeo de referência e a face (ou corpo) de outra pessoa, que não fazia parte do vídeo original. Criam-se áudios falsos, fazendo a inteligência artificial aprender como uma pessoa fala e, a partir daí, obter uma montagem com outras falas, inclusive alterando os lábios</u>'",
+          "c) 'A prática costuma utilizar um vídeo de referência e a face (ou corpo) de outra pessoa, que não fazia parte do vídeo original. Criam-se áudios falsos, fazendo a inteligência artificial aprender como uma pessoa fala e, a partir daí, obter uma montagem com outras falas, inclusive alterando os lábios'",
           "d) 'Isso ocorre porque as novas redes neurais (sistemas de computação que funcionam como neurônios do cérebro humano), a evolução da capacidade de processamento e a redução de custos da computação em nuvem têm facilitado o acesso a essa tecnologia'",
           "e) 'As redes sociais devem se manter configuradas como privadas, já que fotos, áudios ou vídeos disponíveis publicamente podem ser utilizados para alimentar a inteligência artificial e engendrar deep fakes.'"
         ],
@@ -18725,7 +18655,7 @@
       {
         "pergunta": "(CESGRANRIO - Esc BB/BB/Agente de Tecnologia/2023) O trecho do texto que resume o objetivo do 'empreendedorismo social' é",
         "alternativas": [
-          "a) '<u>A meta é transformar uma realidade, promover o bem-estar da sociedade e agregar valor com cunho social</u>.'",
+          "a) 'A meta é transformar uma realidade, promover o bem-estar da sociedade e agregar valor com cunho social.'",
           "b) 'os empreendimentos sociais analisam seu desempenho a partir do impacto social gerado por sua atuação.'",
           "c) 'ser inovadora; realizável; autossustentável; contar com a participação de diversos segmentos da sociedade'.",
           "d) 'Quem tem interesse de atuar nessa área precisa trabalhar em grupo e formar parcerias'.",
@@ -18859,7 +18789,7 @@
         "alternativas": [
           "a) 'Há algum tempo, se você quisesse avaliar as perspectivas de alguém crescer na carreira, poderia considerar pedir um teste de QI'. (parágrafo 1)",
           "b) 'o QE é visto como um kit de habilidades que pode nos ajudar a ter sucesso em vários aspectos da vida.' (parágrafo 2)",
-          "c) '<u>A tecnologia mudou bastante a forma como alguns trabalhos são feitos, e a tendência continuará.</u>' (parágrafo 5)",
+          "c) 'A tecnologia mudou bastante a forma como alguns trabalhos são feitos, e a tendência continuará.' (parágrafo 5)",
           "d) 'Seu QI o ajuda nas provas pelas quais precisa passar para se qualificar'. (parágrafo 7)",
           "e) 'Uma coisa boa do QA é que, mesmo que seja difícil mensurá-lo, especialistas dizem que ele pode ser desenvolvido.' (parágrafo 8)"
         ],
@@ -18969,7 +18899,7 @@
           "b) 'Essa estratégia da indústria pode ser vista como inimiga do consumidor' (l. 8-9).",
           "c) 'Planejar inovação é extremamente importante para melhoria e aumento da capacidade técnica de um produto' (l. 13-15).",
           "d) 'Isso não significa que o consumidor está refém de trocas constantes de equipamento' (l. 34-35).",
-          "e) '<u>O saldo geral é que as atualizações trazidas pela obsolescência programada trazem benefícios à sociedade</u>' (l. 64-66)."
+          "e) 'O saldo geral é que as atualizações trazidas pela obsolescência programada trazem benefícios à sociedade' (l. 64-66)."
         ],
         "correta": "e) 'O saldo geral é que as atualizações trazidas pela obsolescência programada trazem benefícios à sociedade' (l. 64-66).",
         "explicacao": "A tese defendida pelo autor é que a obsolescência programada, apesar dos desafios, traz benefícios à sociedade (ex: itens de segurança mais eficientes em carros, conectividade de alta qualidade entre pessoas)."
@@ -18978,7 +18908,7 @@
         "pergunta": "(CESGRANRIO / UFRJ / 2019) O fragmento do Texto I que comprova a estratégia argumentativa usada pelo autor para aproximar-se do leitor, buscando persuadi-lo, é:",
         "alternativas": [
           "a) 'Uma câmera com uma resolução melhor pode motivar a compra de um novo celular' (l. 5-7)",
-          "b) '<u>Já imaginou se um carro de hoje fosse igual a um carro dos anos 1970?</u>' (l.15-17)",
+          "b) 'Já imaginou se um carro de hoje fosse igual a um carro dos anos 1970?' (l.15-17)",
           "c) 'Outro sinal é detectado quando não é possível repor acessórios como carregadores compatíveis' (l. 29-31)",
           "d) 'É preciso lembrar também que a obsolescência programada se dá de forma diferente em cada tipo de equipamento.' (l. 49-51)",
           "e) 'É por conta disso que membros de uma mesma família que moram em países diferentes podem conversar diariamente' (l. 68-71)"
@@ -19901,13 +19831,6 @@
         "Errado"],
         "correta": "Errado",
         "explicacao": "As variáveis podem ser classificadas em: <br>a) variáveis quantitativas: são as características que podem ser representadas numericamente, isto é, podem ser medidas em uma escala quantitativa, podendo ser contínuas ou discretas. <br>b) variáveis qualitativas (ou categóricas): são as características que não podem ser expressas numericamente, ou seja, não possuem valores quantitativos. Elas são definidas por categorias que classificam os indivíduos, podendo ser nominais ou ordinais. <br>Analisando as informações dadas na questão, percebemos que X pode adotar valores que vão de 0 (mínimo) a 3,10 (máximo). Logo, como X assume valores numéricos, dizemos que ela é uma variável quantitativa. "
-      },
-      {
-        "pergunta": "(CESPE/TELEBRAS/2015)<br><img src='../dados/imgs/questao_probabilidade_123.png' alt='imagem da questão'><br>Uma empresa coletou e armazenou em um banco de dados diversas informações sobre seus clientes, entre as quais estavam o valor da última fatura vencida e o pagamento ou não dessa fatura. Analisando essas informações, a empresa concluiu que 15% de seus clientes estavam inadimplentes. A empresa recolheu ainda dados como a unidade da Federação (UF) e o CEP da localidade em que estão os clientes. Do conjunto de todos os clientes, uma amostra aleatória simples constituída por 2.175 indivíduos prestou também informações sobre sua renda domiciliar mensal, o que gerou o histograma apresentado. <br>Com base nessas informações e no histograma, julgue o item a seguir. O CEP da localidade dos clientes e o valor da última fatura vencida são variáveis quantitativas. ",
-        "alternativas": ["Certo",
-        "Errado"],
-        "correta": "Errado",
-        "explicacao": "O CEP, embora possua uma representação numérica, não exprime quantidades e, portanto, não é uma variável quantitativa. Esse código número apenas qualifica as ruas de um determinado endereço, podendo ser classificada como uma variável qualitativa.<br>O valor da última fatura vencida, por sua vez, é sim uma variável quantitativa."
       },
       {
         "pergunta": "(CESPE/TELEBRAS/2015) Roberto comprou, por R$ 2.800,00, rodas de liga leve para seu carro, e, ao estacionar no shopping, ficou indeciso sobre onde deixar o carro, pois, caso o coloque no estacionamento público, correrá o risco de lhe roubarem as rodas, ao passo que, caso o coloque no estacionamento privado, terá de pagar R$ 70,00, com a garantia de que eventuais prejuízos serão ressarcidos pela empresa administradora. <br>Considerando que p seja a probabilidade de as rodas serem roubadas no estacionamento público, que X seja a variável aleatória que representa o prejuízo, em reais, ao deixar o carro no estacionamento público, e que Y seja a variável aleatória que representa o valor, em reais, desembolsado por Roberto ao deixar o carro no estacionamento pago, julgue o item subsequente. <br>A variável aleatória Y é contínua. ",
