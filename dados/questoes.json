@@ -2532,7 +2532,7 @@
         "c) proprietário e registro membro.", 
         "d) principal e registro auxiliar.",
         "e) total e registro parcial."],
-        "correta": "a) letra A",
+        "correta": "c) proprietário e registro membro.",
         "explicacao": "Os principais tipos de registros representados no modelo hierárquico são: <br>Registro Proprietário: É o registro pai na hierarquia. Por exemplo, no contexto da empresa, o CEO seria o registro proprietário, pois não possui um registro pai. <br>Registro Membro: São os registros filhos na hierarquia, que estão abaixo do registro proprietário. No exemplo da empresa, os diretores seriam registros membros, pois possuem o CEO como registro pai. <br>Logo, temos a nossa resposta na alternativa C."
       },
       {
@@ -3603,7 +3603,7 @@
         "c) Apenas I e III.", 
         "d) Apenas II e III.",
         "e) I, II e III."],
-        "correta": "a) letra A",
+        "correta": "a) Apenas II.",
         "explicacao": "A alternativa correta é: a) Apenas II. <br>Comentário: Apenas a assertiva II está correta em relação à descrição dos três níveis da arquitetura ANSI/SPARC: <br>● Nível físico: Neste nível, especifica-se como os dados são armazenados fisicamente no disco, detalhando aspectos como organização de arquivos, índices e estruturas de dados utilizadas para acesso eficiente aos dados. <br>● Nível lógico: Este nível descreve a estrutura completa do banco de dados, incluindo a definição do esquema, ou seja, as tabelas, relacionamentos, chaves primárias e estrangeiras, entre outros elementos que definem a estrutura dos dados e suas relações. <br>● Nível de visão: Refere-se às visões ou perspectivas dos usuários sobre os dados. Permite que diferentes usuários tenham diferentes visões ou subconjuntos dos dados do banco de dados, de acordo com suas necessidades e permissões de acesso. Isso é útil para garantir a segurança e a privacidade dos dados, bem como para simplificar o acesso aos dados, fornecendo visões personalizadas para diferentes usuários."
       },
       {
@@ -3621,25 +3621,6 @@
         "Errado"],
         "correta": "Certo",
         "explicacao": "Aula 01 Estratégia - Videoaula 07"
-      },
-      {
-        "pergunta": "QUESTÃO MÚLTIPLA ALTERNATIVA",
-        "alternativas": [
-        "a) letra A", 
-        "b) letra B", 
-        "c) letra C", 
-        "d) letra D",
-        "e) letra E"],
-        "correta": "a) letra A",
-        "explicacao": "XXXX"
-      },
-      {
-        "pergunta": "QUESTÃO V OU F",
-        "alternativas": [
-        "Certo",
-        "Errado"],
-        "correta": "X",
-        "explicacao": "XXX"
       }
     ],
 
@@ -5121,7 +5102,7 @@
         "c) 1, 3, 4 e 2;", 
         "d) 2, 4, 3 e 1;",
         "e) 2, 1, 3 e 4."],
-        "correta": "a) letra A",
+        "correta": "b) 1, 2, 4 e 3;",
         "explicacao": "Apenas observando a tabela, já podemos concluir facilmente que M1 é aquele que incluir apenas papel moeda em poder do público e depósitos à vista, assim como apenas M4 inclui títulos públicos de alta liquidez, deixando-nos entre as alternativas “b” e “c”: <br>M1 - Papel moeda em poder do público + Depósitos à Vista <br>M2 - M1 + Depósitos de Poupança + Títulos emitidos por Instituições Depositárias + Depósitos Especiais Remunerados <br>M3 - M2 + Fundos de Investimentos + Operações Compromissadas Selic <br>M4 - M3 + Títulos Públicos Federais de Alta Liquidez <br>A redução nas cotas de fundos de investimentos reduz M3, mas nada altera em relação ao M2, de forma que temos nosso gabarito."
       },
       {
@@ -5431,7 +5412,7 @@
         "c) Banco do Brasil", 
         "d) Banco Nacional de Desenvolvimento Econômico e Social (BNDES)",
         "e) Comissão de Valores Mobiliários (CVM)"],
-        "correta": "a) letra A",
+        "correta": "b) Conselho Monetário Nacional",
         "explicacao": "Esse é o tipo de questão que você não pode errar, então vamos reforçar: <br>1. O Conselho Monetário Nacional (CMN) determina até junho a meta de inflação para o ano seguinte, mediante proposta do Ministro da Economia. <br>a. Essa meta possui um intervalo de tolerância. <br>b. Exemplo: a meta para 2021 foi determinada em 3%, com tolerância de 1,5 ponto percentual para cima ou para baixo. <br>2. O Banco Central do Brasil define qual deve ser a taxa de juros para atingimento da meta: a Selic Meta. <br>a. Portanto, o BCB busca que a taxa Selic seja igual à Selic Meta. <br>b. A cada 45 dias, diretores do BCB se reúnem no Copom (Comitê de Política Monetária), e revisam a Selic Meta. Ou seja, reavaliam o cenário econômico para concluir se a taxa de juros precisa ser ajustada para cumprir a meta de inflação. Por isso, vemos com frequência notícias de que o BCB aumentou ou reduziu a meta da taxa Selic. <br>c. Para atingir a Selic Meta, o Banco Central realiza operações compromissados no Selic. <br>3. A meta de inflação é considerada cumprida quando a variação acumulada da inflação - medida pelo IPCA, relativa ao período de janeiro a dezembro de cada ano calendário - situar-se na faixa do seu respectivo intervalo de tolerância. <br>4. Caso a meta não seja cumprida, o Presidente do Banco Central do Brasil divulgará publicamente as razões do descumprimento, por meio de carta aberta ao Ministro de Economia."
       },
       {
@@ -8779,16 +8760,6 @@
         "explicacao": "questão de sintaxe."
       },
       {
-        "pergunta": "(MJSP/2020) Assinale a alternativa que apresenta o código Python que implementa corretamente uma função para o cálculo da área de um retângulo, bem como o código que imprime o seu resultado.",
-        "alternativas": ["a)<br>def area_retangulo(comp, larg){<br>return comp * larg}<br>print('A área é ' +<br>area_retangulo (2, 4)", 
-        "b)<br>fuc area_retangulo(comp, larg): return comp * larg print('A área é '|| <br>area_retangulo (2, 4)", 
-        "c)<br>def area_retangulo(comp, larg)(<br><br>return comp * larg)<br>print('A área é {}'.format(area_retangulo (2, 4)))", 
-        "d)<br>fuc area_retangulo(comp, larg): return comp * larg; println('A área é ' + <br>area_retangulo (2, 4)",
-        "e)<br>def area_retangulo(comp, larg):<br>return comp * larg<br>print('A área é {}'.format<br>(area_retangulo (2, 4)))"],
-        "correta": "a) letra A",
-        "explicacao": "questão de sintaxe."
-      },
-      {
         "pergunta": "(MJSP/2020) Um desenvolvedor implementou um programa para exibir a média de um dado retirado de uma grande base de dados. Para isso, foi utilizada a linguagem Python. O trecho do código que mostra o resultaddo é apresentado a seguir. Assinale a alternativa correta acerca desse trecho de código sabendo que a média do usuário foi 75.<br>print('Sua média foi {}.'.format(med))",
         "alternativas": ["a) O programa imprime: Sua média foi 75.", 
         "b) O programa imprime: Sua média foi {}.", 
@@ -9667,7 +9638,7 @@
         "c) 0",
         "d) 1",
         "e) 2"],
-        "correta": "a) letra A",
+        "correta": "d) 1",
         "explicacao": "Temos a construção de uma variável n a partir de diferentes elementos retirados da lista x. A questão exige que você saiba fazer o posicionamento da lista para responder corretamente.<br>Veja que cada elemento tem uma posição para números positivos, e pra números negativos. Com isso, podemos afirmar que:<br>• x[2] = 3 <br>• x[1] = 2 <br>• x[-2] = 4 <br><br>• n = 3 + 2 – 4 = 1"
       },
       {
@@ -9710,25 +9681,6 @@
         "Errado"],
         "correta": "Errado",
         "explicacao": "Temos um for que itera sobre o enumerate(), uma função que interage com listas. Essa função retorna dois valores: <br>• Um valor para o índice – representado por i na sintaxe <br>• Um valor para o item – representado por j na sintaxe <br>Esses valores retornados são sempre nessa ordem – primeiro o índice, depois o item. <br>Em seguida, temos um print – com a seguinte estrutura: <br>print(“{i}”, j) <br>Veja que temos uma certa sacanagem da banca. Tentamos fazer uma f-string com o valor do índice, e em seguida o valor do item. Porém não há f antes da string – a sintaxe deveria ser print(f”{i}”, j) para termos o resultado que a banca propôs. <br>Da forma como está escrito, as saídas serão: <br>{i} abacaxi <br>{i} banana <br>{i} abacate <br>{i} morango <br>{i} jabuticaba <br>Portanto, item errado."
-      },
-      {
-        "pergunta": "QUESTÃO V OU F (<img src='../dados/imgs/questao_desenvolvimento_XX.png' alt='imagem da questão'><br>)",
-        "alternativas": [
-        "Certo",
-        "Errado"],
-        "correta": "X",
-        "explicacao": "XXX"
-      },
-      {
-        "pergunta": "QUESTÃO MÚLTIPLA ALTERNATIVA",
-        "alternativas": [
-        "a) letra A", 
-        "b) letra B", 
-        "c) letra C", 
-        "d) letra D",
-        "e) letra E"],
-        "correta": "a) letra A",
-        "explicacao": "XXXX"
       }
     ],
 
@@ -11292,14 +11244,6 @@
         "alternativas": [
         "Certo",
         "Errado"],
-        "correta": "X",
-        "explicacao": "XXX"
-      },
-      {
-        "pergunta": "(Cebraspe – Prefeitura de Fortaleza - CE/2017) Ao instituir programa para a reforma de presídios federais, o governo federal determinou que fosse criada uma entidade para fiscalizar e controlar a prestação dos serviços de reforma. Nessa situação, tal entidade, devido à sua finalidade e desde que criada mediante lei específica, constituirá uma agência executiva.",
-        "alternativas": [
-        "Certo",
-        "Errado"],
         "correta": "Errado",
         "explicacao": "Segundo a Profª. Maria Sylvia Zanella Di Pietro, a agência executiva é uma qualificação dada à autarquia ou fundação que tenha celebrado contrato de gestão com o órgão da Administração Direta a que se acha vinculada, para melhoria da eficiência e redução de custos. Não se trata de entidade instituída com a denominação de agência executiva. Trata-se de entidade preexistente (autarquia ou fundação governamental) que, uma vez preenchidos os requisitos legais, recebe a qualificação de agência executiva, podendo perdê-la, se deixar de atender aos requisitos. Portanto, como no caso do enunciado foi criada uma nova entidade, não seria uma agência executiva."
       },
@@ -11454,23 +11398,496 @@
         "explicacao": "Muito simples: na desconcentração, são criados órgãos; ao passo que, na descentralização, são criados entes. Assim, a definição da questão é a de descentralização."
       },
       {
-        "pergunta": "QUESTÃO V OU F",
+        "pergunta": "(Cebraspe / STM / 2025) A utilização de dados pessoais, pelo titular, para o exercício regular de um direito dele não pode ser feita em seu prejuízo.",
         "alternativas": [
         "Certo",
         "Errado"],
-        "correta": "X",
-        "explicacao": "XXX"
+        "correta": "Certo",
+        "explicacao": "Questão correta, explicação no vídeo 19 da aula 12 do estratégia."
       },
       {
-        "pergunta": "QUESTÃO MÚLTIPLA ALTERNATIVA",
+        "pergunta": "(Cebraspe / STM / 2025) Não se aplicam as regras da LGPD ao tratamento de dados pessoais para fins exclusivamente jornalísticos, a exemplo de reportagem para a TV Justiça.",
         "alternativas": [
-        "a) letra A", 
-        "b) letra B", 
-        "c) letra C", 
-        "d) letra D",
-        "e) letra E"],
-        "correta": "a) letra A",
-        "explicacao": "XXXX"
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Questão correta, explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / ANM / 2025) A proteção de dados assegurada pela LGPD abrange apenas as operações de tratamento de dados pessoais realizadas entre particular e o poder público.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Questão incorreta, explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / ANM / 2025) O tratamento de dados pessoais realizado para fins exclusivos de segurança pública, defesa nacional, segurança do Estado ou atividades de investigação e repressão de infrações penais se submete às disposições da LGPD, pois as normas gerais nela contidas são de interesse nacional e devem ser observadas pela União, pelos estados, pelo Distrito Federal e pelos municípios.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Questão incorreta, explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / Funpresp EXE / 2025) A Lei Geral de Proteção de Dados Pessoais prevê como fundamentos da disciplina da proteção de dados pessoais a livre iniciativa, a livre concorrência e a defesa do consumidor.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Questão correta, explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / TRF6 / 2025 / Analista) A LGPD disciplina a proteção de dados pessoais com fundamento na autodeterminação informativa e na liberdade de expressão, informação, comunicação e opinião.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Questão correta, explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / TRF6 / 2025 / Analista) Para fins da LGPD, os dados anonimizados são considerados, em regra, dados pessoais.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "O item está incorreto. Em regra, os dados anonimizados não serão considerados dados pessoais, conforme prevê o Art. 12 da Lei 13.709/2018: <u>Os dados anonimizados não serão considerados dados pessoais</u> para os fins desta Lei, salvo quando o processo de anonimização ao qual foram submetidos for revertido, utilizando exclusivamente meios próprios, ou quando, com esforços razoáveis, puder ser revertido."
+      },
+      {
+        "pergunta": "(Cebraspe / SEBRAE / 2025 / Analista Técnico I) Assinale a opção em que é citado o princípio previsto na Lei Geral de Proteção de Dados Pessoais (LGPD) ao qual o SEBRAE deve atender ao realizar o enriquecimento e a atualização dos dados pessoais de seus clientes.",
+        "alternativas": [
+        "a) segurança", 
+        "b) prevenção", 
+        "c) qualidade dos dados", 
+        "d) transparência"],
+        "correta": "c) qualidade dos dados",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / APEX Brasil / 2022 / Analista) As atividades de tratamento de dados pessoais deverão observar a boa-fé e outros princípios. No que se refere a esses princípios, julgue os seguintes itens.<br>I. O livre acesso é o princípio que está relacionado à garantia, aos titulares, de consulta facilitada, permitida a cobrança pelo acesso em casos específicos.<br>II. A não discriminação é o princípio que está relacionado à impossibilidade de realização do tratamento para fins discriminatórios ilícitos ou abusivos.<br>III. A transparência é o princípio que está relacionado à demonstração, pelo agente, da adoção de medidas eficazes e capazes de comprovar a observância e o cumprimento das normas de proteção de dados pessoais e da eficácia dessas medidas.<br>Assinale a opção correta.",
+        "alternativas": [
+        "a) Apenas o item I está certo.", 
+        "b) Apenas o item II está certo.", 
+        "c) Apenas os itens I e III estão certos.", 
+        "d) Todos os itens estão certos."],
+        "correta": "b) Apenas o item II está certo.",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / TRF6 / 2025 / Analista) O tratamento de dados pessoais só poderá ser realizado nas hipóteses taxativas previstas na LGPD, que incluem, por exemplo, a situação em que tal tratamento de dados visa ao exercício regular de direitos em processo judicial, administrativo ou arbitral.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "O item prevê corretamente uma das hipóteses de tratamento de dados: <br>Lei 13.709/2018, Art. 7º - O tratamento de dados pessoais somente poderá ser realizado nas seguintes hipóteses: (..) <br>VI - Para o exercício regular de direitos em processo judicial, administrativo ou arbitral, esse último nos termos da Lei nº 9.307, de 23 de setembro de 1996 (Lei de Arbitragem)."
+      },
+      {
+        "pergunta": "(CEBRASPE/ICMBio - Técnico Ambiental - 2022) O tratamento de dados pessoais somente poderá ser realizado mediante o fornecimento de consentimento por seu titular, mesmo que este os tenha tornado manifestamente públicos.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Se o próprio titular do dado pessoal tornou-o público, não há que se falar em necessidade de seu consentimento para tratamento: <br>Art. 7º, § 4º É dispensada a exigência do consentimento previsto no caput deste artigo para os dados tornados manifestamente públicos pelo titular, resguardados os direitos do titular e os princípios previstos nesta Lei."
+      },
+      {
+        "pergunta": "(Cebraspe / CAU-BR / 2024) Uma das exigências para que haja o tratamento de dados pessoais é o consentimento pelo titular dos dados, exceto no caso de os dados serem tornados manifestamente públicos pelo seu titular.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / CAU-BR / 2024) Cabe ao controlador e ao operador atuarem como canal de comunicação entre os titulares dos dados e a Autoridade Nacional de Proteção de Dados.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / Funpresp EXE / 2025) Aquele que realiza o tratamento de dados pessoais em nome do operador é denominado controlador.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / ANM / 2025 / Especialista em Recursos Minerais) A Lei Geral de Proteção de Dados Pessoais (LGPD) assegura às empresas públicas e às sociedades de economia mista que atuam em regime de concorrência o mesmo tratamento dispensado às pessoas jurídicas de direito privado particulares.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / TRF6 / 2025 / Analista) Na hipótese de o tratamento de dados pessoais pelo poder público ser realizado para o cumprimento de obrigação legal ou regulatória pelo controlador, a obrigação legal decorre de uma norma de conduta, isto é, uma regra que disciplina um comportamento, em geral estabelecendo um fato ou uma hipótese legal, com uma possível consequência jurídica em caso de descumprimento.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / TELEBRAS - Especialista em Gestão de Telecomunicações / 2022) Em regra, a comunicação ou o uso compartilhado de dados pessoais de pessoa jurídica de direito público a pessoa de direito privado será informado à autoridade nacional e dependerá de consentimento do titular.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "A assertiva está plenamente de acordo com o art. 27 da LGPD: <br>Art. 27. A comunicação ou o uso compartilhado de dados pessoais de pessoa jurídica de direito público a pessoa de direito privado será informado à autoridade nacional e dependerá de consentimento do titular, exceto: (..)"
+      },
+      {
+        "pergunta": "(Cebraspe / CAPES / 2024) O poder público pode coletar e tratar dados pessoais manifestadamente tornados públicos pelo seu titular, sem necessidade do consentimento deste, nos casos em que houver persecução do interesse público.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / CNPQ / 2024) Segundo a Lei nº 13.709/2018, o titular dos dados pessoais tem assegurado o direito de obter informações a respeito do tratamento dos seus dados.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / CAU-BR / 2024) O titular dos dados tem direito a obter do controlador, em relação aos dados do titular por ele tratados, a anonimização, o bloqueio ou a eliminação de dados desnecessários em desconformidade com o disposto na LGPD.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / CAU-BR / 2024) Nos casos em que for indispensável a proteção da vida ou da incolumidade física do titular, desobriga-se o fornecimento de consentimento de acesso a dados sensíveis desse titular.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe / CNMP / 2023 / Analista) No tocante aos dados pessoais sensíveis e ao seu tratamento, julgue o item seguinte com base na Lei Geral de Proteção de Dados (LGPD) - Lei nº 13.709/2018.<br>Na hipótese de cumprimento de obrigação legal ou regulatória pelo controlador, o tratamento de dados pessoais sensíveis pode ocorrer independentemente de consentimento legal do seu titular.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE/IBAMA - Técnico Ambiental - 2022) É permitido o tratamento de dados pessoais sensíveis, inclusive sem o consentimento do titular, nas hipóteses em que for indispensável para a proteção do crédito.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE - Perito Médico Previdenciário INSS - 2025) É possível o tratamento dos dados sensíveis quando o titular, ou seu responsável legal, consenti-lo, de forma clara e destacada, para propósitos específicos.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE - Perito Médico Previdenciário INSS - 2025) O tratamento dos dados sensíveis poderá ocorrer, inclusive, visando à proteção da vida ou da incolumidade física do titular ou de terceiro.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE - TRT 10ª REGIÃO - 2025 - ANALISTA) Quando for indispensável para o exercício regular de direitos, inclusive em contrato e em processo judicial e administrativo, o tratamento de dados pessoais sensíveis pode ser realizado sem o consentimento do titular dos dados pessoais.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE - ANM - 2025 - Especialista em Recursos Minerais) O tratamento de dados pessoais de crianças pode ser realizado, desde que siga o recomendado no Estatuto da Criança e do Adolescente.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE - Funpresp EXE - 2025) A Autoridade Nacional de Proteção de Dados (ANPD) é uma autarquia de natureza especial.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE/APEX - Analista - 2022) A Autoridade Nacional de Proteção de Dados (ANPD)",
+        "alternativas": [
+        "a) é entidade da administração pública federal com natureza jurídica de empresa pública.", 
+        "b) é órgão com autonomia técnica, mas sem poder decisório.", 
+        "c) prevê mandato dos membros do seu Conselho Diretor por, no máximo, dois anos.", 
+        "d) é composta de corregedoria e ouvidoria."],
+        "correta": "d) é composta de corregedoria e ouvidoria.",
+        "explicacao": "A letra (A) está incorreta, pois tem natureza de autarquia. <BR>A letra (B) está incorreta, visto que possui autonomia técnica e poder decisório também. <BR>A letra (C) está incorreta, pois o mandato de seus membros é de 4 anos <BR>A letra (D) está correta, pois menciona dois órgãos que compõem a ANPD."
+      },
+      {
+        "pergunta": "(CEBRASPE - ANM - 2025 - Especialista em Recursos Minerais) Quando houver infração à LGPD em decorrência do tratamento de dados pessoais por órgãos públicos, a autoridade nacional poderá enviar informe com medidas cabíveis para fazer cessar a violação.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE - CAPES - 2024) As sanções previstas na LGPD não podem ser aplicadas cumulativamente.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE - SEBRAE - 2025) Acerca do tratamento de dados pessoais, julgue os itens a seguir, conforme a política relativa à proteção de dados e privacidade do sistema SEBRAE.<br>I. Embora tenha direito de acesso aos dados pessoais, o titular não tem direito à correção de dados pessoais desatualizados.<br>II. No tratamento de dados pessoais, devem ser definidas as responsabilidades dos agentes envolvidos (controladores e operadores).<br>III. Os dados pessoais que necessitam ser tratados com base no legítimo interesse devem ser submetidos à análise do encarregado pelo tratamento de dados pessoais do SEBRAE.<br>Assinale a opção correta.",
+        "alternativas": [
+        "a) Apenas os itens I e II estão certos.", 
+        "b) Apenas os itens I e III estão certos.", 
+        "c) Apenas os itens II e III estão certos.", 
+        "d) Todos os itens estão certos."],
+        "correta": "c) Apenas os itens II e III estão certos.",
+        "explicacao": "Explicação no vídeo 19 da aula 12 do estratégia."
+      },
+      {
+        "pergunta": "(Cebraspe/TCE – MS / 2025) Assinale a opção em que é citada sanção administrativa prevista na Lei Geral de Proteção de Dados Pessoais.",
+        "alternativas": [
+        "a) advertência, com indicação de prazo para a adoção de medidas corretivas", 
+        "b) cassação definitiva do CNPJ da empresa infratora", 
+        "c) suspensão do exercício da atividade de tratamento dos dados pessoais a que se refere a infração pelo período máximo de 3 meses, prorrogável por igual período", 
+        "d) prisão do controlador de dados em caso de reincidência grave",
+        "e) multa simples, de até 1% do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no seu último exercício, excluídos os tributos, limitada, no total, a R$ 50.000.000"],
+        "correta": "a) advertência, com indicação de prazo para a adoção de medidas corretivas",
+        "explicacao": "Examinando as sanções previstas no art. 52 da LGPD, percebemos que a letra (A) está correta: <br>\"Art. 52. Os agentes de tratamento de dados, em razão das infrações cometidas às normas previstas nesta Lei, ficam sujeitos às seguintes sanções administrativas aplicáveis pela autoridade nacional: I - advertência, com indicação de prazo para adoção de medidas corretivas;\" <br>As letras (B) e (D) estão incorretas, pois a LGPD não prevê cassação do CNPJ como sanção, muito menos a prisão (apenas sanções administrativas, não sanções penais). <br>A letra (C) está incorreta em razão do prazo. A suspensão do exercício da atividade de tratamento de dados tem período máximo de 6 (seis) meses, prorrogável por igual período, e não 3 meses. <br>\"Art. 52, XI - suspensão do exercício da atividade de tratamento dos dados pessoais a que se refere a infração pelo período máximo de 6 (seis) meses, prorrogável por igual período;\" <br>A letra (E) está incorreta, pois o limite da multa é de até 2% do faturamento, e não 1%. <br>\"Art. 52. (..) II - multa simples, de até 2% (dois por cento) do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no seu último exercício, excluídos os tributos, limitada, no total, a R$ 50.000.000,00 (cinquenta milhões de reais) por infração;\""
+      },
+      {
+        "pergunta": "(Cebraspe/TRF 6/ Analista - 2025) A Lei Geral de Proteção de Dados Pessoais (LGPD) não se aplica ao tratamento de dados pessoais realizado para fins exclusivos de atividades de investigação e repressão de infrações penais.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "O item está correto, ao mencionar hipótese de não aplicação da LGPD prevista em seu Art. 4º, inciso III: <br>Lei 13.709/2018, Art. 4º - Esta Lei não se aplica ao tratamento de dados pessoais: <br>(..) <br>III - realizado para fins exclusivos de: (..) <br>d) atividades de investigação e repressão de infrações penais;"
+      },
+      {
+        "pergunta": "(CEBRASPE/BACEN - 2024) Nos termos da LGPD, dados pessoais sensíveis, como os relativos à saúde e à vida sexual do titular, podem ser tratados para fins sanitários.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "A assertiva está correta. O art. 11, inciso II, alínea \"f\" da LGPD autoriza o tratamento desses dados sem consentimento do titular quando necessário para a tutela da saúde, exclusivamente em procedimentos realizados por profissionais de saúde, serviços de saúde ou autoridade sanitária, garantindo a proteção da saúde pública."
+      },
+      {
+        "pergunta": "(CEBRASPE/CGE-RJ - 2024) A LGPD não se aplica ao tratamento de dados pessoais realizado para fins exclusivos de atividades de investigação e repressão de infrações penais.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Questão correta, por disposição literal da LGPD, a lei não se aplica ao tratamento realizado para fins exclusivos de atividades de investigação e repressão de infrações penais, conforme art. 4º da Lei nº 13.709/2018: <br>Art. 4º Esta Lei não se aplica ao tratamento de dados pessoais: <br>III - realizado para fins exclusivos de: <br>a) segurança pública; <br>b) defesa nacional; <br>c) segurança do Estado; ou <br>d) atividades de investigação e repressão de infrações penais;"
+      },
+      {
+        "pergunta": "(CEBRASPE/CGE-RJ - 2024) A LGPD aplica-se ao tratamento de dados pessoais coletados em território nacional.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Questão correta, uma das exigências possíveis para aplicação da LGPD é que os dados pessoais que sejam objeto de tratamento sejam coletados em território nacional, conforme disposições da Lei nº 13.709/2018: <br>Art. 3º Esta Lei aplica-se a qualquer operação de tratamento realizada por pessoa natural ou por pessoa jurídica de direito público ou privado, independentemente do meio, do país de sua sede ou do país onde estejam localizados os dados, desde que: <br>I - a operação de tratamento seja realizada no território nacional; <br>I - a atividade de tratamento tenha por objetivo a oferta ou o fornecimento de bens ou serviços ou o tratamento de dados de indivíduos localizados no território nacional; ou <br>III - os dados pessoais objeto do tratamento tenham sido coletados no território nacional. <br>§ 1º Consideram-se coletados no território nacional os dados pessoais cujo titular nele se encontre no momento da coleta."
+      },
+      {
+        "pergunta": "(CEBRASPE/IBAMA - Analista Ambiental - Licenciamento Ambiental - 2022) Dado com identificação genética ou biométrica de pessoas naturais é definido como dado pessoal sensível pela Lei n.º 13.709/2018.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "O item está de acordo com a definição legal de dado sensível: <br>art. 5º, II - Dado pessoal sensível: dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural;"
+      },
+      {
+        "pergunta": "(CEBRASPE/DPE RO - Técnico da Defensoria Pública - Técnico em Informática - 2022) Segundo a Lei Geral de Proteção de Dados Pessoais, a pessoa natural ou jurídica a quem compete decisões referentes ao tratamento de dados pessoais é denominada",
+        "alternativas": [
+        "a) titular.", 
+        "b) autoridade.", 
+        "c) controlador.", 
+        "d) operador.",
+        "e) encarregado."],
+        "correta": "c) controlador.",
+        "explicacao": "A letra (C) está correta, visto que o conceito apresentado é de controlador, sendo que as demais alternativas estão todas incorretas: <br>Art. 5º Para os fins desta Lei, considera-se: <br>VI - controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais; <br>V - titular: pessoa natural a quem se referem os dados pessoais que são objeto de tratamento; <br>VII - operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador; <br>VIII - encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD); <br>XIX - autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional."
+      },
+      {
+        "pergunta": "(CEBRASPE/PETROBRAS - Profissional Petrobras de Nível Superior - Analista de Sistema - Processo de Negócio - 2022) Configura-se um dado anonimizado quando, ao se utilizar meios técnicos com sucesso, se perdeu a possibilidade de associação direta de um dado a um indivíduo, de modo que esse indivíduo não possa ser identificado.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "A questão apresenta corretamente o conceito de dado anonimizado: <br>III – dado anonimizado: dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento;"
+      },
+      {
+        "pergunta": "(CEBRASPE/TELEBRAS - Especialista em Gestão de Telecomunicações - Administrativo - 2022) A respeito da Lei Geral de Proteção de Dados Pessoais (LGPD), julgue o item a seguir. <br>Segundo a referida lei, considera-se encarregado a pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "O item se equivoca ao confundir os conceitos de operador e encarregado: <br>Art. 5º, VII – operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador; VIII – encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD)"
+      },
+      {
+        "pergunta": "(CEBRASPE/TCE-SC - Auditor Fiscal de Controle Externo - Ciências da Computação - 2022) Competem ao controlador, e não a encarregado, as decisões referentes ao tratamento de dados pessoais.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "É isso mesmo, o item está de acordo com as definições legais de controlador e encarregado: <br>Art. 5º Para os fins desta Lei, considera-se: <br>VI - controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais; <br>VIII - encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD);"
+      },
+      {
+        "pergunta": "(CEBRASPE/TELEBRAS - Especialista em Gestão de Telecomunicações - Administrativo - 2022) A respeito da Lei Geral de Proteção de Dados Pessoais (LGPD), julgue o item a seguir. <br>Essa lei não se aplica ao tratamento de dados pessoais realizados para fins exclusivos de segurança pública.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "A questão cobrou corretamente hipótese de não aplicação da LGPD, prevista em seu art. 4º."
+      },
+      {
+        "pergunta": "(CEBRASPE/PGE-RJ - Analista - Sistemas e Métodos - 2022) De acordo com a Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais), o encarregado deve realizar o tratamento de dados pessoais em nome do controlador, com o objetivo de proteger os direitos fundamentais de privacidade.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Questão tentando confundir os conceitos de operador e encarregado: <br>Art. 5º, VII – operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador; VIII – encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD);"
+      },
+      {
+        "pergunta": "(CEBRASPE/ICMBio - Técnico Ambiental - 2022) Os dados pessoais serão eliminados após o término de seu tratamento, sendo autorizada a sua conservação para a finalidade de estudo por órgão de pesquisa, bem como garantida, sempre que possível, a anonimização desses dados.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Em regra, os dados pessoais <b>serão eliminados após o término de seu tratamento</b>, no âmbito e nos limites técnicos das atividades (art. 16). No entanto, pode ser <u>autorizada a conservação dos dados pessoais</u> (após o término do tratamento) para determinadas finalidades, entre elas o estudo por órgão de pesquisa: <br>Art. 16. Os dados pessoais serão eliminados após o término de seu tratamento, no âmbito e nos limites técnicos das atividades, autorizada a conservação para as seguintes finalidades: (..) <br>II - estudo por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais;"
+      },
+      {
+        "pergunta": "(CEBRASPE/PETROBRAS - Profissional Petrobras de Nível Superior - Analista de Sistema - Processo de Negócio - 2022) Ainda que seja para cumprimento de obrigação regulatória pelo controlador do dado, o titular deve consentir previamente a sua utilização.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "O item está errado, visto que a LGPD permite o tratamento de dados mesmo sem o consentimento do titular nas hipóteses listadas nos incisos II a X a seguir: <br>Art. 7º O tratamento de dados pessoais somente poderá ser realizado nas seguintes hipóteses: <br>I - mediante o fornecimento de consentimento pelo titular; <br>II - para o cumprimento de obrigação legal ou regulatória pelo controlador; <br>III - pela administração pública, para o tratamento e uso compartilhado de dados necessários à execução de políticas públicas previstas em leis e regulamentos ou respaldadas em contratos, convênios ou instrumentos congêneres, observadas as disposições do Capítulo <br>IV desta Lei; IV - para a realização de estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais; <br>V - quando necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular, a pedido do titular dos dados; <br>VI - para o exercício regular de direitos em processo judicial, administrativo ou arbitral, esse último nos termos da Lei nº 9.307, de 23 de setembro de 1996 (Lei de Arbitragem) ; <br>VII - para a proteção da vida ou da incolumidade física do titular ou de terceiro; <br>VIII - para a tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária; <br>IX - quando necessário para atender aos interesses legítimos do controlador ou de terceiro, exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais; ou <br>X - para a proteção do crédito, inclusive quanto ao disposto na legislação pertinente."
+      },
+      {
+        "pergunta": "(CEBRASPE/TCE-SC - Auditor Fiscal de Controle Externo - Ciências da Computação - 2022) Em caso de cumprimento de obrigação regulatória pelo controlador, permite-se o tratamento de dados pessoais.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "De modo similar, o cumprimento de obrigação legal ou regulatória pelo controlador é hipótese que permite o tratamento de dados pessoais: <br>Art. 7º O tratamento de dados pessoais somente poderá ser realizado nas seguintes hipóteses: <br>II - para o cumprimento de obrigação legal ou regulatória pelo controlador;"
+      },
+      {
+        "pergunta": "(CEBRASPE/TELEBRAS - Especialista em Gestão de Telecomunicações - Advogado - 2022) Os dados pessoais de crianças poderão ser coletados sem consentimento dos pais ou do responsável legal quando for necessário para a proteção delas, hipótese em que tais dados poderão, ainda, ser repassados a terceiros.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Em regra, exige-se o consentimento para tratamento de dados de crianças, sendo que tal consentimento deixa de ser exigido nas hipóteses de dado necessário para proteção da criança. Todavia, em nenhum caso será possível o repasse do dado a terceiro sem consentimento: <br>Art. 14, § 1º O tratamento de dados pessoais de crianças deverá ser realizado com o consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal. <br>§ 3º Poderão ser coletados dados pessoais de crianças sem o consentimento a que se refere o § 1º deste artigo quando a coleta for necessária para contatar os pais ou o responsável legal, utilizados uma única vez e sem armazenamento, ou para sua proteção, e em nenhum caso poderão ser repassados a terceiro sem o consentimento de que trata o § 1º deste artigo."
+      },
+      {
+        "pergunta": "(CEBRASPE/TELEBRAS - Técnico em Gestão de Telecomunicações - Assistente Administrativo - 2022) Na hipótese de tratamento de dados pessoais de crianças, a legislação de regência exige que ambos os pais deem o consentimento específico e em destaque, dada a ampla proteção das crianças no ordenamento pátrio.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "O item está equivocado, na medida em que não se exige de ambos os pais, mas de apenas um deles: <br>Art. 14, § 1º O tratamento de dados pessoais de crianças deverá ser realizado com o consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal."
+      },
+      {
+        "pergunta": "(CEBRASPE/TELEBRAS - Especialista em Gestão de Telecomunicações - 2022) Anonimização dos dados pessoais é um direito do titular dos dados, que pode, ainda, requerer o bloqueio ou a eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto na legislação de regência.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "A anonimização, o bloqueio e a eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto nesta Lei é um dos direitos do titular dos dados: <br>Art. 18, IV - anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto nesta Lei;"
+      },
+      {
+        "pergunta": "(CEBRASPE/TELEBRAS - Advogado - 2022) Em respeito aos princípios de proteção de dados pessoais, o uso compartilhado de dados pessoais pelo poder público deve atender a finalidades específicas de execução de políticas públicas.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "A questão tem como fundamento o art. 26, caput, da LGPD, que reforça o princípio da finalidade (preceito geral da LGPD previsto em seu artigo 6º) também no uso compartilhado de dados pelo poder público: <br>Art. 26. O uso compartilhado de dados pessoais pelo Poder Público deve atender a finalidades específicas de execução de políticas públicas e atribuição legal pelos órgãos e pelas entidades públicas, respeitados os princípios de proteção de dados pessoais elencados no art. 6º desta Lei."
+      },
+      {
+        "pergunta": "(CEBRASPE/BANESE - Técnico Bancário I - 2021) É vedado ao poder público transferir a entidades privadas dados pessoais constantes na base de dados a que ele tenha acesso, inclusive na hipótese de visar exclusivamente a prevenção de fraudes e irregularidades.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Apesar de, em regra, o poder público estar proibido de transferir dados pessoais a entidades privadas, existem situações excepcionais em que será possível a transferência, como ocorre na hipótese de prevenção de fraudes e irregularidades: <br>Art. 26, § 1º É vedado ao Poder Público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso, exceto: (..) <br>V - na hipótese de a transferência dos dados objetivar exclusivamente a prevenção de fraudes e irregularidades, ou proteger e resguardar a segurança e a integridade do titular dos dados, desde que vedado o tratamento para outras finalidades."
+      },
+      {
+        "pergunta": "(CEBRASPE/IBAMA - Técnico Ambiental - 2022) O operador que causar dano a outrem no desempenho da atividade de tratamento de dados pessoais, por descumprir as obrigações da legislação de proteção de dados, terá responsabilidade subsidiária ao controlador.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "O item está incorreto, visto que a responsabilidade do operador será solidária com o controlador (e não subsidiária): <br>Art. 42, §1º, I - o operador responde solidariamente pelos danos causados pelo tratamento quando descumprir as obrigações da legislação de proteção de dados ou quando não tiver seguido as instruções lícitas do controlador, hipótese em que o operador equipara-se ao controlador, salvo nos casos de exclusão previstos no art. 43 desta Lei;"
+      },
+      {
+        "pergunta": "(CEBRASPE/FUNPRESP-EXE - Analista de Previdência Complementar - Jurídica - 2022) A obrigação de os agentes de tratamento de dados pessoais repararem dano patrimonial será afastada se não houver violação à legislação de proteção de dados.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Exato, a questão traz corretamente uma das 3 hipóteses de afastamento da responsabilidade dos agentes de tratamento: <br>Art. 43. Os agentes de tratamento só não serão responsabilizados quando provarem: <br>I - que não realizaram o tratamento de dados pessoais que lhes é atribuído; <br>- que, embora tenham realizado o tratamento de dados pessoais que lhes é atribuído, não houve violação à legislação de proteção de dados; ou <br>- que o dano é decorrente de culpa exclusiva do titular dos dados ou de terceiro."
+      },
+      {
+        "pergunta": "(CEBRASPE/DPE-RO - Analista da Defensoria Pública - Programação - 2022) De acordo com a Lei Geral de Proteção de Dados Pessoais, assinale a opção que indica quem deve comunicar à autoridade nacional a ocorrência de incidente de segurança relacionado a dados pessoais que possa acarretar risco ou dano relevante.",
+        "alternativas": [
+        "a) titular", 
+        "b) segurança de TI", 
+        "c) operador", 
+        "d) controlador",
+        "e) encarregado"],
+        "correta": "d) controlador",
+        "explicacao": "O dever de realizar tal comunicação à ANPD e ao titular dos dados foi atribuído ao controlador: <br>Art. 48. O controlador deverá comunicar à autoridade nacional e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares."
+      },
+      {
+        "pergunta": "(CEBRASPE/SEFAZ-AL - Auditor de Finanças e Controle de Arrecadação da Fazenda Estadual - 2021) De acordo com a LGPD, qualquer entidade que intervenha em uma das fases do tratamento de dados pessoais obriga-se a garantir a segurança da informação desses dados, mesmo após o término do tratamento.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "É exatamente isto. Mesmo após o término do tratamento, os agentes ou qualquer pessoa que tenha tratado dados, deverá garantir a segurança deles: <br>Art. 47. Os agentes de tratamento ou qualquer outra pessoa que intervenha em uma das fases do tratamento obriga-se a garantir a segurança da informação prevista nesta Lei em relação aos dados pessoais, <u>mesmo após o seu término.</u>"
+      },
+      {
+        "pergunta": "(CEBRASPE/IBAMA - Técnico Ambiental - 2022) Na aplicação da sanção de multa a agente de tratamento de dados, será considerada a condição econômica dele.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "A condição econômica do infrator será, sim, avaliada para definição das sanções a serem aplicadas: <br>Art. 52, § 1º As sanções serão aplicadas após procedimento administrativo que possibilite a oportunidade da ampla defesa, de forma gradativa, isolada ou cumulativa, de acordo com as peculiaridades do caso concreto e considerados os seguintes parâmetros e critérios: <br>I - a gravidade e a natureza das infrações e dos direitos pessoais afetados; <br>II - a boa-fé do infrator; <br>III - a vantagem auferida ou pretendida pelo infrator; <br>IV - a condição econômica do infrator; <br>V - a reincidência; <br>VI - o grau do dano; <br>VII - a cooperação do infrator; <br>VIII - a adoção reiterada e demonstrada de mecanismos e procedimentos internos capazes de minimizar o dano, voltados ao tratamento seguro e adequado de dados, em consonância com o disposto no inciso II do § 2º do art. 48 desta Lei; <br>IX- a adoção de política de boas práticas e governança; <br>X - a pronta adoção de medidas corretivas; e <br>XI - a proporcionalidade entre a gravidade da falta e a intensidade da sanção."
+      },
+      {
+        "pergunta": "(CEBRASPE/BANRISUL - Técnico de Tecnologia da Informação - Gestão de Tecnologia da Informação - 2022) A Autoridade Nacional de Proteção de Dados (ANPD) é uma autarquia de natureza especial, dotada de autonomia técnica e decisória, com patrimônio próprio e com sede e foro no Distrito Federal.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Com base no mesmo raciocínio da questão anterior, percebemos que esta está correta. <br>Art. 55-A. Fica criada a Autoridade Nacional de Proteção de Dados (ANPD), autarquia de natureza especial, dotada de autonomia técnica e decisória, com patrimônio próprio e com sede e foro no Distrito Federal."
+      },
+      {
+        "pergunta": "(CEBRASPE/ALECE - Analista Legislativo - Controle Interno - 2021) No que diz respeito ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade, é correto afirmar que",
+        "alternativas": [
+        "a) sua composição conta com representação equânime de todos os poderes.", 
+        "b) os representantes serão designados, por ato específico do chefe de cada poder, de acordo com a origem do indicado.", 
+        "c) devem ser elaborados relatórios regionais acerca do nível de transparência e aplicação da política de privacidade.", 
+        "d) os representantes que compõem o referido conselho terão mandato de dois anos, permitida uma recondução.",
+        "e) devem ser elaborados estudos e realizados debates e audiências públicas sobre a proteção de dados pessoais."],
+        "correta": "e) devem ser elaborados estudos e realizados debates e audiências públicas sobre a proteção de dados pessoais.",
+        "explicacao": "A letra (A) está incorreta, visto que a distribuição não é equânime entre os Poderes. A título de exemplo, dos 23 representantes, o Poder Executivo Federal conta com 5 e o Legislativo com apenas 2: <br>Art. 58-A. O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto de 23 (vinte e três) representantes, titulares e suplentes, dos seguintes órgãos: <br>I - 5 (cinco) do Poder Executivo federal; <br>II - 1 (um) do Senado Federal; <br>III - 1 (um) da Câmara dos Deputados; <br>A letra (B), incorreta, visto que serão todos designados pelo Presidente da República: <br>Art. 58-A, § 1º Os representantes serão designados por ato do Presidente da República, permitida a delegação. <br>A letra (C), incorreta, visto que tais relatórios dizem respeito a uma política nacional (e não regional): <br>II - elaborar relatórios anuais de avaliação da execução das ações da Política Nacional de Proteção de Dados Pessoais e da Privacidade; <br>A letra (D) está incorreta por um detalhe sutil: o prazo de 2 anos aplica-se apenas aos representantes \"não governamentais\" do CNPD: <br>Art. 58-A, § 3º Os representantes de que tratam os incisos VII, VIII, IX, X e XI do caput deste artigo e seus suplentes [de entidades da sociedade civil, de instituições científicas, tecnológicas e de inovação, de confederações sindicais, de entidades representativas do setor empresarial e de entidades representativas do setor laboral]: <br>- serão indicados na forma de regulamento; <br>- não poderão ser membros do Comitê Gestor da Internet no Brasil; III - terão mandato de 2 (dois) anos, permitida 1 (uma) recondução. <br>A letra (E), correta, de acordo com a lista de competências do CNPD: <br>Art. 58-B, IV - elaborar estudos e realizar debates e audiências públicas sobre a proteção de dados pessoais e da privacidade; e"
       }
     ],
 
@@ -11551,14 +11968,6 @@
         "Errado"],
         "correta": "Certo",
         "explicacao": "Segundo Martin Fowler, pode-se fixar um orçamento para o software antes de desenvolvê-lo. A abordagem ágil comum é fixar tempo e preço, deixando o escopo variar (os requisitos são variáveis) de forma controlada. É o famoso: “Tempo fixo, escopo variável”."
-      },
-      {
-        "pergunta": "QUESTÃO V OU F",
-        "alternativas": [
-        "Certo",
-        "Errado"],
-        "correta": "X",
-        "explicacao": "XXX"
       },
       {
         "pergunta": "(CESPE / MPOG – 2015) Metodologias de desenvolvimento ágil enfocam atividades de projeto e implementação, desconsiderando as atividades de elicitação de requisitos e a produção de documentação.",
@@ -11656,25 +12065,6 @@
         "e) Significa que a qualidade do código e as práticas são utilizadas para garantir um código de alta qualidade."],
         "correta": "e) Significa que a qualidade do código e as práticas são utilizadas para garantir um código de alta qualidade.",
         "explicacao": "(a) Errado, software em funcionamento é mais valorizado do que documentação abrangente – e um indicativo melhor de qualidade; (b) Errado, colaboração com o cliente é mais valorizado que negociação e contratos; (c) Errado, metodologias ágeis prezam mais pelo software funcionando do que documentação abrangente; (d) Errado, metodologias ágeis prezam mais pelo software funcionando do que documentação abrangente; (e) Correto, a qualidade de um software é medida baseado na qualidade do código-fonte e das práticas de programação utilizadas."
-      },
-      {
-        "pergunta": "QUESTÃO MÚLTIPLA ALTERNATIVA",
-        "alternativas": [
-        "a) letra A", 
-        "b) letra B", 
-        "c) letra C", 
-        "d) letra D",
-        "e) letra E"],
-        "correta": "a) letra A",
-        "explicacao": "XXXX"
-      },
-      {
-        "pergunta": "QUESTÃO V OU F",
-        "alternativas": [
-        "Certo",
-        "Errado"],
-        "correta": "X",
-        "explicacao": "XXX"
       }
     ],
 
@@ -12726,7 +13116,7 @@
         "c) Recomenda usar uma base de dados que permita, com base em problemas/incidentes registrados no passado ou problemas já conhecidos, identificar mais rapidamente soluções temporárias ou definitivas para a resolução do incidente.", 
         "d) Envolve investigar a causa raiz de incidentes frequentes ou críticos, visando evitá-los no futuro.",
         "e) Propõe criar modelos (ou templates) de incidentes com o objetivo que os mesmos sejam resolvidos de forma mais eficiente, através da definição dos passos a serem seguidos, responsabilidades, precauções a serem tomadas antes da resolução do incidente, entre outros."],
-        "correta": "a) letra A",
+        "correta": "d) Envolve investigar a causa raiz de incidentes frequentes ou críticos, visando evitá-los no futuro.",
         "explicacao": "A alternativa D (\"Envolve investigar a causa raiz de incidentes frequentes ou críticos, visando evitá-los no futuro.\") é a que NÃO faz parte da prática de Gestão de Incidentes no ITIL v4, e sim está mais alinhada com a prática de Gestão de Problemas. <br>A Gestão de Incidentes no ITIL v4 tem como foco a restauração rápida dos serviços de TI após um incidente, minimizando o impacto negativo na operação dos negócios e na experiência do usuário, sem necessariamente resolver a causa raiz do problema. Enquanto isso, a investigação da causa raiz é uma atividade central da Gestão de Problemas, cujo objetivo é evitar a recorrência de incidentes eliminando suas causas fundamentais. <br>Vamos revisar as demais opções para entender seus papéis dentro da Gestão de Incidentes: <br>a) Tem por objetivo minimizar o impacto negativo de incidentes através da restauração, no menor tempo possível, do serviço nos níveis acordados de operação. Esta afirmação descreve corretamente um dos principais objetivos da Gestão de Incidentes, focando na rápida restauração do serviço. <br>b) Orienta que incidentes devam ser registrados, priorizados e gerenciados de modo a atender expectativas de usuários/clientes. O tempo de resolução deve estar entre as expectativas pré-acordadas. Isso também faz parte da Gestão de Incidentes, enfatizando a importância de registrar, priorizar e gerenciar incidentes de forma eficaz para atender às expectativas dos usuários e clientes. <br>c) Recomenda usar uma base de dados que permita, com base em problemas/incidentes registrados no passado ou problemas já conhecidos, identificar mais rapidamente soluções temporárias ou definitivas para a resolução do incidente. Esta descrição alinha-se com o uso de uma Base de Dados de Erros Conhecidos (KEDB), que é uma prática recomendada tanto na Gestão de Incidentes quanto na Gestão de Problemas para agilizar a identificação e aplicação de soluções para incidentes. <br>e) Propõe criar modelos (ou templates) de incidentes com o objetivo que os mesmos sejam resolvidos de forma mais eficiente, através da definição dos passos a serem seguidos, responsabilidades, precauções a serem tomadas antes da resolução do incidente, entre outros. O uso de modelos ou templates é uma prática recomendada na Gestão de Incidentes, pois ajuda a padronizar e agilizar a resolução de incidentes comuns, garantindo que todas as etapas necessárias sejam seguidas."
       },
       {
@@ -12759,7 +13149,7 @@
         "c) Apenas I, III e IV.", 
         "d) Apenas I e IV.",
         "e) Apenas II e III."],
-        "correta": "a) letra A",
+        "correta": "b) Apenas II, III e IV.",
         "explicacao": "A alternativa correta é a letra B, que inclui as assertivas II, III e IV como corretas. Vamos analisar cada uma brevemente: <br>I. Gerenciamento da continuidade do serviço não é descrito corretamente. O objetivo principal desta prática é garantir que a TI possa fornecer serviços mínimos necessários em caso de uma interrupção, e não estabelecer e manter relacionamento com os clientes. Portanto, a assertiva I está incorreta. <br>II. Gerenciamento da demanda tem o objetivo de entender e influenciar a demanda do cliente por serviços, bem como gerenciar as fontes dessa demanda. Isso ajuda a garantir que a capacidade de serviço esteja alinhada com as necessidades dos clientes e as variações na demanda sejam gerenciadas efetivamente. A assertiva II está correta. <br>III. Gerenciamento financeiro é responsável por planejar e gerenciar o orçamento dos serviços de TI, bem como os recursos necessários para fornecer esses serviços. Isso inclui a contabilidade de custos, orçamentação, e cobrança de serviços, se aplicável. A assertiva III está correta. <br>IV. Gerenciamento do conhecimento visa garantir que as informações certas estejam disponíveis no momento certo para as pessoas certas, facilitando a tomada de decisões informadas. Isso é crucial para a eficácia operacional e a melhoria contínua. A assertiva IV está correta. <br>Portanto, as assertivas II (Gerenciamento da demanda), III (Gerenciamento financeiro) e IV (Gerenciamento do conhecimento) estão corretas, o que faz da alternativa B a resposta correta."
       },
       {
@@ -16171,25 +16561,6 @@
         "Certo", 
         "Errado"],
         "correta": "XXXX",
-        "explicacao": "XXXX"
-      },
-      {
-        "pergunta": "QUESTÃO V OU F (<img src='../dados/imgs/questao_desenvolvimento_XX.png' alt='imagem da questão'><br>)",
-        "alternativas": [
-        "Certo", 
-        "Errado"],
-        "correta": "XXXX",
-        "explicacao": "XXXX"
-      },
-      {
-        "pergunta": "QUESTÃO MÚLTIPLA ALTERNATIVA (<img src='../dados/imgs/questao_desenvolvimento_XX.png' alt='imagem da questão'><br>)",
-        "alternativas": [
-        "a) letra A", 
-        "b) letra B", 
-        "c) letra C", 
-        "d) letra D",
-        "e) letra E"],
-        "correta": "a) letra A",
         "explicacao": "XXXX"
       }
     ],
