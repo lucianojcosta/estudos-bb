@@ -80,12 +80,6 @@
         "explicacao": "<br>Perfeito! O objetivo da arquitetura de três esquemas é separar as aplicações do usuário do banco de dados físico. Nessa arquitetura, os esquemas podem ser definidos nos três níveis a seguir: <br>1. O nível interno tem um esquema interno, que descreve a estrutura do armazenamento físico do banco de dados. O esquema interno usa um modelo de dados físico e descreve os detalhes completos do armazenamento de dados e caminhos de acesso para o banco de dados. <br>2. O nível conceitual tem um esquema conceitual, que descreve a estrutura do banco de dados inteiro para uma comunidade de usuários. O esquema conceitual oculta os detalhes das estruturas de armazenamento físico e se concentra na descrição de entidades, tipos de dados, relacionamentos, operações do usuário e restrições. <br>3. O nível externo ou de visão inclui uma série de esquemas externos ou visões do usuário. Cada esquema externo descreve a parte do banco de dados em que um grupo de usuários em particular está interessado e oculta o restante do banco de dados do grupo de usuários. "
       },
       {
-        "pergunta": "(CESPE / STM - 2018) O modelo conceitual, que reflete uma estrutura simplificada do banco de dados, é responsável por registrar como os dados estão armazenados no sistema de gerenciamento de banco de dados (SGBD).",
-        "alternativas": ["Certo", "Errado"],
-        "correta": "Errado",
-        "explicacao": "O responsável por dizer como os dados estão armazenados no Sistema Gerenciador de Banco de Dados (SGBD) é o Modelo Físico! O Modelo Conceitual é responsável por dizer apenas quais serão os dados armazenados."
-      },
-      {
         "pergunta": "(CESPE / TCE-PB - 2018) A respeito de SGBD, assinale a opção correta. ",
         "alternativas": ["a) Um SGBD é um software que não prevê as funções de definição, recuperação e alteração de dados, sendo essa tarefa a função básica de um sistema de banco de dados.", 
         "b) A consistência de dados é o princípio que determina a manutenção de determinado dado em vários arquivos diferentes.", 
@@ -519,7 +513,7 @@
         "d) entidade associativa.",
         "e) especialização."],
         "correta": "c) autorrelacionamento.",
-        "explicacao": "A questão trata de uma entidade PESSOA em um relacionamento chamado CASAMENTO com diversas ocorrências da mesma entidade PESSOA. Logo, a questão trata do conceito de autorrelacionamento."
+        "explicacao": "Vamos analisar o conceito associado a cada uma das alternativas. <br>Generalização se refere ao processo funcionalmente inverso da especialização no qual se identificam as características comuns que passarão a caracterizar uma nova superclasse que generaliza as entidades-tipo originais. <br>Relacionamento binário trata do relacionamento entre duas entidades. <br>Auto relacionamento trata do relacionamento de uma entidade com ela mesma, o exemplo clássico é o relacionamento gerencia entre um empregado e outro. Também se refere ao contexto da resposta da nossa questão <br>Por fim, entidade associativa que substitui a associação entre relacionamentos, a qual não é prevista pelo modelo ER, é um relacionamento que passa a ser tratado como entidade, permitindo o uso de relacionamento opcional."
       },
       {
         "pergunta": "(ESAF / ESAF – 2015) No projeto de um banco de dados, uma propriedade importante de um relacionamento é a de quantas ocorrências de uma entidade podem estar associadas a uma determinada ocorrência através do relacionamento. Essa propriedade é chamada de:",
@@ -3607,20 +3601,138 @@
         "explicacao": "A alternativa correta é: a) Apenas II. <br>Comentário: Apenas a assertiva II está correta em relação à descrição dos três níveis da arquitetura ANSI/SPARC: <br>● Nível físico: Neste nível, especifica-se como os dados são armazenados fisicamente no disco, detalhando aspectos como organização de arquivos, índices e estruturas de dados utilizadas para acesso eficiente aos dados. <br>● Nível lógico: Este nível descreve a estrutura completa do banco de dados, incluindo a definição do esquema, ou seja, as tabelas, relacionamentos, chaves primárias e estrangeiras, entre outros elementos que definem a estrutura dos dados e suas relações. <br>● Nível de visão: Refere-se às visões ou perspectivas dos usuários sobre os dados. Permite que diferentes usuários tenham diferentes visões ou subconjuntos dos dados do banco de dados, de acordo com suas necessidades e permissões de acesso. Isso é útil para garantir a segurança e a privacidade dos dados, bem como para simplificar o acesso aos dados, fornecendo visões personalizadas para diferentes usuários."
       },
       {
-        "pergunta": "(2018 / CESPE - FUB - Técnico de Tecnologia da Informação) Julgue o item seguinte, a respeito dos conceitos de modelagem de dados e níveis de abstração.<br>No modelo de entidade-relacionamento, uma entidade se caracteriza por um objeto do mundo real que possui um conjunto de propriedades; os valores de um subconjunto dessas propriedades podem identificar de maneira única a entidade.",
-        "alternativas": [
-        "Certo",
-        "Errado"],
-        "correta": "Certo",
-        "explicacao": "Aula 01 Estratégia - Videoaula 07"
-      },
-      {
         "pergunta": "(2018 / CESPE - FUB - Técnico de Tecnologia da Informação) Julgue o item seguinte, a respeito dos conceitos de modelagem de dados e níveis de abstração.<br>Na cardinalidade de mapeamento entre o conjunto de entidades X e Y de uma associação um-para-um, uma entidade em X é associada, no máximo, a uma entidade em Y, e uma entidade em Y é associada, no máximo, a uma entidade em X",
         "alternativas": [
         "Certo",
         "Errado"],
         "correta": "Certo",
-        "explicacao": "Aula 01 Estratégia - Videoaula 07"
+        "explicacao": "Certo!! Na cardinalidade 1-1 cada elemento dos conjuntos de entidades que participam do relacionamento só pode estar associado a um elemento da outra entidade. Lembre-se do relacionamento entre armário e funcionário. Cada funcionário tem apenas um armário e cada armário é possuído por apenas um empregado. Afinal, você não vai querer compartilhar um local onde você guarda sua roupa de academia que você fez antes de ir pro trabalho com outra pessoal. :)"
+      },
+      {
+        "pergunta": "(CEBRASPE (CESPE) - Ass Min (MPC TCE-PA)/TCE-PA/Informática/2019) As seguintes informações foram extraídas de um diagrama de entidadesrelacionamento no contexto de um banco de dados relacional.<br><img src='../dados/imgs/questao_bancodedados_15.png' alt='imagem da questão'><br>De acordo com as informações do texto 9A1-I, assinale a opção correta, com relação à leitura das regras do negócio representadas no modelo apresentado.",
+        "alternativas": [
+        "a) Ao realizar uma reserva, o cliente pode escolher um ou vários trechos de voo. Existem várias opções de aeronaves para o trecho reservado.", 
+        "b) Ao realizar uma reserva, o cliente pode escolher um ou vários trechos de voo, mas existe apenas uma aeronave alocada para o trecho reservado.", 
+        "c) Ao realizar uma reserva, o cliente pode escolher apenas um trecho de voo, mas existem várias opções de aeronaves para o trecho reservado.", 
+        "d) Um trecho de voo está relacionado a apenas uma reserva.",
+        "e) Ao realizar uma reserva, o cliente recebe um único número de assento, válido para todos os trechos que forem reservados."],
+        "correta": "b) Ao realizar uma reserva, o cliente pode escolher um ou vários trechos de voo, mas existe apenas uma aeronave alocada para o trecho reservado.",
+        "explicacao": "A questão acima apresenta um diagrama de entidades-relacionamento no contexto de um banco de dados. Vamos analisar cada uma das alternativas da questão: <br>Errado. A primeira parte está correta, o cliente pode escolher um ou vários trechos de voo. Porém, analisando os relacionamentos entre as entidades, não existem várias opções de aeronaves para o trecho reservado. <br>Correto. Conforme vimos na LETRA A. A primeira parte está correta e a segunda também. <br>Errado. O cliente pode escolher um ou vários trechos de voo. E não existem várias opções de aeronaves para o trecho reservado. <br>Errado. Temos um relacionamento um para muitos. Um trecho de voo está relacionado a muitas reservas. <br>Errado. Ao realizar uma reserva, o cliente recebe um único número de reserva. O número do assento está relacionado a reserva do trecho, o cliente irá receber um número de assento para cada trecho escolhido. <br>Assim, podemos encontrar nossa resposta na alternativa B"
+      },
+      {
+        "pergunta": "(CEBRASPE (CESPE) - Tec (FUB)/FUB/Tecnologia da Informação/2018) Julgue o item seguinte, a respeito dos conceitos de modelagem de dados e níveis de abstração. <br>No modelo de entidade-relacionamento, uma entidade se caracteriza por um objeto do mundo real que possui um conjunto de propriedades; os valores de um subconjunto dessas propriedades podem identificar de maneira única a entidade.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "No geral, todas as entidades possuem um conjunto de atributos identificadores que conseguem identificar univocamente cada instância da mesma. Esse conjunto de atributos é chamado de chave primária por alguns autores. Logo, temos uma afirmativa correta."
+      },
+      {
+        "pergunta": "(CEBRASPE (CESPE) - AFA (SEFAZ RS)/SEFAZ RS/2018) No modelo entidade-relacionamento, as propriedades particulares que descrevem uma entidade são denominadas",
+        "alternativas": [
+        "a) valores.", 
+        "b) atributos.", 
+        "c) chaves primárias.", 
+        "d) relacionamentos.",
+        "e) instâncias."],
+        "correta": "b) atributos.",
+        "explicacao": "A questão trata dos conceitos básicos do modelo entidade- relacionamento. Os atributos caracterizam uma entidade, por exemplo, uma entidade \"Pessoa\" e alguns atributos como nome, CPF, Identidade, Endereço, Data de nascimento. Consegue perceber que esses atributos estão descrevendo uma pessoa? Desta forma, já podemos marcar nossa resposta na alternativa B, mas vamos analisar as alternativas: <br>a) Valores são as instâncias ou os dados que serão efetivamente preenchidos para cada atributo. Por exemplo, o atributo data de nascimento pode conter o valor \"05/10/1995\". <br>Chaves primárias identificam unicamente uma instância numa determinada entidade ou relacionamento. <br>Relacionamentos associam uma ou mais entidades de acordo com a realidade que se quer modelar. <br>Instâncias são ocorrências em uma determinada estrutura de banco de dados, podemos ter instância do banco de dados, de uma tabela ou de um atributo desta tabela."
+      },
+      {
+        "pergunta": "(CEBRASPE (CESPE) - APF/PF/2018)<br><img src='../dados/imgs/questao_bancodedados_16.png' alt='imagem da questão'><br>Considerando o modelo entidade-relacionamento (ER) precedente, julgue o seguinte item, relativo a banco de dados. <br>Conforme o modelo ER em questão, um tipo de produto pode estar associado a somente 1 produto e cada produto possui um preço e uma descrição.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Temos que lembrar que a leitura da cardinalidade do relacionamento entre duas entidades é feita de forma “cruzada”, neste caso, cada produto está associado a um tipo de produto e cada tipo de produto pode estar associado a vários produtos. Logo, temos uma alternativa incorreta."
+      },
+      {
+        "pergunta": "(CEBRASPE (CESPE) - APF/PF/2018)<br><img src='../dados/imgs/questao_bancodedados_16.png' alt='imagem da questão'><br>Considerando o modelo entidade-relacionamento (ER) precedente, julgue o seguinte item, relativo a banco de dados. <br>Considerando-se apenas o diagrama apresentado, infere-se que, na aplicação das regras para a transformação do modelo ER em um modelo relacional, é necessário realizar a fusão das tabelas referentes às entidades envolvidas no relacionamento.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Questão 06 da videoaula 07 da aula 01 de banco de dados do estratégia."
+      },
+      {
+        "pergunta": "(CEBRASPE (CESPE) - APF/PF/2018)<br><img src='../dados/imgs/questao_bancodedados_16.png' alt='imagem da questão'><br>Considerando o modelo entidade-relacionamento (ER) precedente, julgue o seguinte item, relativo a banco de dados. <br>Situação hipotética: Ao analisar o modelo ER em questão, Paulo verificou que há duas chaves identificadas com o mesmo nome: código - em tipo de produto e em produto. Paulo sabe que o conceito de chaves é básico para estabelecer relações entre linhas de tabelas de um banco de dados relacional e que as chaves primárias devem ser únicas. Assertiva: Nessa situação, Paulo deve invalidar o modelo ER em questão, pois ele está semanticamente errado, já que não pode haver chaves primárias com nomes iguais, ainda que em entidades distintas.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Questão 07 da videoaula 07 da aula 01 de banco de dados do estratégia."
+      },
+      {
+        "pergunta": "(Ano: 2018 Banca: CESPE Órgão: STJ Cargo: Técnico Judiciário – Suporte Técnico) Acerca de banco de dados, julgue os itens que se seguem. <br>Em um diagrama MER, a entidade representa uma coisa concreta do mundo real, enquanto as coisas abstratas são representadas pelo relacionamento entre as entidades.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Os nomes ou as coisas do mundo real ou imaginário são sempre entidades no modelo entidade-relacionamento. O que representa os relacionamentos são os verbos ou ações associadas a cada entidade. Desta forma, temos a afirmação acima como incorreta."
+      },
+      {
+        "pergunta": "(Ano: 2018 Banca: CESPE Órgão: STJ Cargo: Técnico Judiciário – Desenvolvimento de Sistemas) Julgue os itens a seguir, referentes à modelagem de dados. <br>Generalização é o processo de definição de um tipo de entidade a partir de duas ou mais entidades que possuem atributos em comum — por exemplo, as entidades carro e ônibus podem ser generalizadas na superclasse veículo.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Sabemos que quando pensamos em um modelo de dados, uma possível hierarquia entre os dados pode ser construída de forma que a entidade pai tenha os atributos comuns as suas respectivas entidades filhas. A esse conceito dar-se o nome de generalização, que é justamente o mesmo conceito descrito na questão. Logo, a alternativa está correta."
+      },
+      {
+        "pergunta": "(Ano: 2017 Banca: CESPE Órgão: TRT - 7ª Região Cargo: Técnico Judiciário – Tecnologia da Informação) Assinale a opção correta a respeito de modelagem de dados.",
+        "alternativas": [
+        "a) O relacionamento M:N entre duas entidades é representado no modelo físico por três entidades, com relacionamentos 1:M e N:1 entre elas.", 
+        "b) Relacionamento unário é quando uma entidade se relaciona apenas com outra entidade no modelo lógico.", 
+        "c) Atributo multivalorado é associado a um conjunto de valores com mais de uma ocorrência.", 
+        "d) Em atributos de tipos numéricos, o conteúdo NULL representa a mesma informação do conteúdo ZERO.",
+        "e) letra E"],
+        "correta": "a) O relacionamento M:N entre duas entidades é representado no modelo físico por três entidades, com relacionamentos 1:M e N:1 entre elas.",
+        "explicacao": "Questão 11 da videoaula 07 da aula 01 de banco de dados do estratégia."
+      },
+      {
+        "pergunta": "(Ano: 2017 Banca: CESPE Órgão: TRT - 7ª Região Cargo: Técnico Judiciário – Tecnologia da Informação) No que diz respeito a banco de dados.",
+        "alternativas": [
+        "a) A notação CrowsFoot é utilizada para representar a cardinalidade dos relacionamentos entre as entidades de um diagrama.", 
+        "b) Uma tabela encontra-se na terceira forma normal (3FN) quando são eliminados os eventuais relacionamentos ternários existentes.", 
+        "c) A chave primária é a base da restrição de integridade referencial, pois estabelece os padrões de valores para o seu conteúdo.", 
+        "d) O termo NoSQL refere-se a bancos de dados que são acessados sem utilização de SQL."],
+        "correta": "a) A notação CrowsFoot é utilizada para representar a cardinalidade dos relacionamentos entre as entidades de um diagrama.",
+        "explicacao": "Questão 12 da videoaula 07 da aula 01 de banco de dados do estratégia."
+      },
+      {
+        "pergunta": "(Ano: 2016 Banca: CESPE Órgão: TCE-PA Prova: Auditor de Controle Externo - Área Informática - Analista de Suporte) No modelo relacional de dados, uma relação é um conjunto de tuplas sem ordenação definida.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Questão 13 da videoaula 07 da aula 01 de banco de dados do estratégia."
+      },
+      {
+        "pergunta": "(Ano: 2016 Banca: CESPE Órgão: TCE-PA Prova: Auditor de Controle Externo - Área Informática - Analista de Suporte) Na cardinalidade binária, as ocorrências envolvem duas entidades, com acesso limitado a até dois registros.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Errado",
+        "explicacao": "Questão 13 da videoaula 07 da aula 01 de banco de dados do estratégia."
+      },
+      {
+        "pergunta": "(Ano: 2016 Banca: CESPE Órgão: TCE-PA Prova: Auditor de Controle Externo - Área Informática - Analista de Suporte) Dois diagramas de entidade de relacionamento são equivalentes se possuem entidades e relacionamentos que geram o mesmo esquema de banco de dados.",
+        "alternativas": [
+        "Certo",
+        "Errado"],
+        "correta": "Certo",
+        "explicacao": "Questão 13 da videoaula 07 da aula 01 de banco de dados do estratégia."
+      },
+      {
+        "pergunta": "(Ano: 2015 Banca: CESPE Órgão: TRE-PI Cargo: Operação de computadores)<br><img src='../dados/imgs/questao_bancodedados_17.png' alt='imagem da questão'><br>De acordo com a notação para diagramas entidade-relacionamento, assinale a opção que descreve a representação acima disposta.",
+        "alternativas": [
+        "a) entidade, atributo, atributo composto e atributo derivado", 
+        "b) relacionamento, atributo, atributo fraco e atributo multivalorado", 
+        "c) entidade fraca, atributo-chave, atributo multivalorado e atributo derivado", 
+        "d) entidade, atributo-chave, atributo multivalorado e atributo derivado",
+        "e) entidade forte, atributo, atributo composto e atributo fraco"],
+        "correta": "c) entidade fraca, atributo-chave, atributo multivalorado e atributo derivado",
+        "explicacao": "Essa questão nos ajuda a relembrar a notação gráfica definida pelo modelo entidade-relacionamento. Os símbolos acima representam, respectivamente: <br>Uma entidade fraca, que significa que a instâncias dessas entidades não conseguem existir dentro do modelo sem a existência de uma instância na entidade pai, conhecida também como forte, proprietária ou identificadora. <br>Um atributo-chave, neste caso, todos os atributos que são caracterizados com essa linha sublinhada abaixo do seu nome fazem parte da chave da entidade. Quando apenas um atributo for sublinhado a chave é conhecida como simples. Caso mais de um atributo seja sublinhado a chave é dita composta. <br>As elipses concêntricas representam um atributo multivalorado. Neste contexto você pode ter várias instâncias de atributos associadas a uma única instância da entidade. O caso clássico de atributo multivalorado é telefone. <br>Um atributo derivado, ele pode ser calculado a partir de um ou mais atributos armazenados na base de dados. Desta forma, ele não precisa ser gravado na base de dados. <br>Após analisar cada uma das representações podemos encontrar nossa resposta na alternativa C"
       }
     ],
 
